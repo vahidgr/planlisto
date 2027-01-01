@@ -4,7 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planlisto support</title>
+<link rel="canonical" href="https://vahidgr.github.io/planlisto/en-US/support">
+<link rel="alternate" hreflang="en" href="https://vahidgr.github.io/planlisto/en-US/support">
+<link rel="alternate" hreflang="en-GB" href="https://vahidgr.github.io/planlisto/en-GB/support">
+<link rel="alternate" hreflang="ar" href="https://vahidgr.github.io/planlisto/ar-SA/support">
+<link rel="alternate" hreflang="de" href="https://vahidgr.github.io/planlisto/de-DE/support">
+<link rel="alternate" hreflang="es" href="https://vahidgr.github.io/planlisto/es-ES/support">
+<link rel="alternate" hreflang="fr" href="https://vahidgr.github.io/planlisto/fr-FR/support">
+<link rel="alternate" hreflang="it" href="https://vahidgr.github.io/planlisto/it/support">
+<link rel="alternate" hreflang="ko" href="https://vahidgr.github.io/planlisto/ko/support">
+<link rel="alternate" hreflang="nl" href="https://vahidgr.github.io/planlisto/nl-NL/support">
+<link rel="alternate" hreflang="no" href="https://vahidgr.github.io/planlisto/no/support">
+<link rel="alternate" hreflang="pt-BR" href="https://vahidgr.github.io/planlisto/pt-BR/support">
+<link rel="alternate" hreflang="pt-PT" href="https://vahidgr.github.io/planlisto/pt-PT/support">
+<link rel="alternate" hreflang="sv" href="https://vahidgr.github.io/planlisto/sv/support">
+<link rel="alternate" hreflang="zh-Hans" href="https://vahidgr.github.io/planlisto/zh-Hans/support">
+<link rel="alternate" hreflang="x-default" href="https://vahidgr.github.io/planlisto/support">
 <link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var locales = ["en-US", "en-GB", "ar-SA", "de-DE", "es-ES", "fr-FR", "it", "ko", "nl-NL", "no", "pt-BR", "pt-PT", "sv", "zh-Hans"], page = "support";
+  function find(tag) {
+    var exact = locales.filter(function (l) { return l.toLowerCase() === tag; })[0];
+    if (exact) return exact;
+    var language = tag.split("-")[0];
+    if (language === "en") return "en-US";
+    if (language === "pt") return tag === "pt" ? "pt-BR" : "pt-PT";
+    if (language === "nb" || language === "nn") return "no";
+    return locales.filter(function (l) { return l.split("-")[0] === language; })[0];
+  }
+  var wanted = navigator.languages || [navigator.language || "en"];
+  for (var i = 0; i < wanted.length; i++) {
+    var locale = find(wanted[i].toLowerCase());
+    if (locale) { location.replace("/planlisto/" + locale + "/" + page + location.hash); return; }
+  }
+})();
+</script>
 </head>
 <body>
 <nav><a href="./">Planlisto</a><a href="support">Support</a><a href="privacy">Privacy</a></nav>
@@ -35,5 +70,21 @@
 <p>No. Apple keeps charging you until you cancel the subscription yourself, as described above. Cancel it before you delete your account or the app.</p>
 <h2>How do I delete my account?</h2>
 <p>In the project list, choose Actions, then Delete Account. This deletes your profile and every project you own, for everyone in them, and you leave all other projects. It cannot be undone, and it does not cancel a subscription. Afterwards, open your Apple Account settings, choose Sign in with Apple, and remove Planlisto there.</p>
+<footer aria-label="Languages">
+<a href="en-US/support" lang="en">English (US)</a>
+<a href="en-GB/support" lang="en-GB">English (UK)</a>
+<a href="ar-SA/support" lang="ar" dir="rtl">العربية</a>
+<a href="de-DE/support" lang="de">Deutsch</a>
+<a href="es-ES/support" lang="es">Español</a>
+<a href="fr-FR/support" lang="fr">Français</a>
+<a href="it/support" lang="it">Italiano</a>
+<a href="ko/support" lang="ko">한국어</a>
+<a href="nl-NL/support" lang="nl">Nederlands</a>
+<a href="no/support" lang="no">Norsk</a>
+<a href="pt-BR/support" lang="pt-BR">Português (Brasil)</a>
+<a href="pt-PT/support" lang="pt-PT">Português (Portugal)</a>
+<a href="sv/support" lang="sv">Svenska</a>
+<a href="zh-Hans/support" lang="zh-Hans">简体中文</a>
+</footer>
 </body>
 </html>

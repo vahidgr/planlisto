@@ -3,9 +3,11 @@
 * { box-sizing: border-box; }
 body { margin: 0 auto; max-width: 42rem; padding: 3rem 1.25rem 4rem; font: 1.0625rem/1.6 -apple-system, system-ui, sans-serif; color: var(--text); background: var(--back); }
 nav { display: flex; gap: 1.25rem; padding-bottom: 1rem; margin-bottom: 2rem; border-bottom: 1px solid var(--line); }
-nav a:first-child { font-weight: 600; margin-right: auto; }
+nav a:first-child { font-weight: 600; margin-inline-end: auto; }
 a { color: var(--link); }
 h1 { font-size: 2rem; line-height: 1.2; letter-spacing: -.01em; margin: 0 0 .5rem; }
 h2 { font-size: 1.25rem; margin: 2.25rem 0 .5rem; }
 .soft { color: var(--soft); }
 li { margin: .35rem 0; }
+footer { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: .9375rem; }
+footer a[aria-current] { color: var(--soft); text-decoration: none; }

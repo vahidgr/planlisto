@@ -4,7 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planlisto: Shared To Do List</title>
+<link rel="canonical" href="https://vahidgr.github.io/planlisto/en-US/">
+<link rel="alternate" hreflang="en" href="https://vahidgr.github.io/planlisto/en-US/">
+<link rel="alternate" hreflang="en-GB" href="https://vahidgr.github.io/planlisto/en-GB/">
+<link rel="alternate" hreflang="ar" href="https://vahidgr.github.io/planlisto/ar-SA/">
+<link rel="alternate" hreflang="de" href="https://vahidgr.github.io/planlisto/de-DE/">
+<link rel="alternate" hreflang="es" href="https://vahidgr.github.io/planlisto/es-ES/">
+<link rel="alternate" hreflang="fr" href="https://vahidgr.github.io/planlisto/fr-FR/">
+<link rel="alternate" hreflang="it" href="https://vahidgr.github.io/planlisto/it/">
+<link rel="alternate" hreflang="ko" href="https://vahidgr.github.io/planlisto/ko/">
+<link rel="alternate" hreflang="nl" href="https://vahidgr.github.io/planlisto/nl-NL/">
+<link rel="alternate" hreflang="no" href="https://vahidgr.github.io/planlisto/no/">
+<link rel="alternate" hreflang="pt-BR" href="https://vahidgr.github.io/planlisto/pt-BR/">
+<link rel="alternate" hreflang="pt-PT" href="https://vahidgr.github.io/planlisto/pt-PT/">
+<link rel="alternate" hreflang="sv" href="https://vahidgr.github.io/planlisto/sv/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vahidgr.github.io/planlisto/zh-Hans/">
+<link rel="alternate" hreflang="x-default" href="https://vahidgr.github.io/planlisto/">
 <link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var locales = ["en-US", "en-GB", "ar-SA", "de-DE", "es-ES", "fr-FR", "it", "ko", "nl-NL", "no", "pt-BR", "pt-PT", "sv", "zh-Hans"], page = "";
+  function find(tag) {
+    var exact = locales.filter(function (l) { return l.toLowerCase() === tag; })[0];
+    if (exact) return exact;
+    var language = tag.split("-")[0];
+    if (language === "en") return "en-US";
+    if (language === "pt") return tag === "pt" ? "pt-BR" : "pt-PT";
+    if (language === "nb" || language === "nn") return "no";
+    return locales.filter(function (l) { return l.split("-")[0] === language; })[0];
+  }
+  var wanted = navigator.languages || [navigator.language || "en"];
+  for (var i = 0; i < wanted.length; i++) {
+    var locale = find(wanted[i].toLowerCase());
+    if (locale) { location.replace("/planlisto/" + locale + "/" + page + location.hash); return; }
+  }
+})();
+</script>
 </head>
 <body>
 <nav><a href="./">Planlisto</a><a href="support">Support</a><a href="privacy">Privacy</a></nav>
@@ -18,5 +53,21 @@
 </ul>
 <p>Only the owner of a project pays. People you invite never need a plan. The app shows the price in your own currency before you subscribe.</p>
 <p>A subscription renews automatically until you cancel. <a href="support#subscribe">How to subscribe, change or cancel</a>. Apple’s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">standard terms of use</a> apply.</p>
+<footer aria-label="Languages">
+<a href="en-US/" lang="en">English (US)</a>
+<a href="en-GB/" lang="en-GB">English (UK)</a>
+<a href="ar-SA/" lang="ar" dir="rtl">العربية</a>
+<a href="de-DE/" lang="de">Deutsch</a>
+<a href="es-ES/" lang="es">Español</a>
+<a href="fr-FR/" lang="fr">Français</a>
+<a href="it/" lang="it">Italiano</a>
+<a href="ko/" lang="ko">한국어</a>
+<a href="nl-NL/" lang="nl">Nederlands</a>
+<a href="no/" lang="no">Norsk</a>
+<a href="pt-BR/" lang="pt-BR">Português (Brasil)</a>
+<a href="pt-PT/" lang="pt-PT">Português (Portugal)</a>
+<a href="sv/" lang="sv">Svenska</a>
+<a href="zh-Hans/" lang="zh-Hans">简体中文</a>
+</footer>
 </body>
 </html>

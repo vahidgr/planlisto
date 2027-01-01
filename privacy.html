@@ -4,7 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planlisto privacy policy</title>
+<link rel="canonical" href="https://vahidgr.github.io/planlisto/en-US/privacy">
+<link rel="alternate" hreflang="en" href="https://vahidgr.github.io/planlisto/en-US/privacy">
+<link rel="alternate" hreflang="en-GB" href="https://vahidgr.github.io/planlisto/en-GB/privacy">
+<link rel="alternate" hreflang="ar" href="https://vahidgr.github.io/planlisto/ar-SA/privacy">
+<link rel="alternate" hreflang="de" href="https://vahidgr.github.io/planlisto/de-DE/privacy">
+<link rel="alternate" hreflang="es" href="https://vahidgr.github.io/planlisto/es-ES/privacy">
+<link rel="alternate" hreflang="fr" href="https://vahidgr.github.io/planlisto/fr-FR/privacy">
+<link rel="alternate" hreflang="it" href="https://vahidgr.github.io/planlisto/it/privacy">
+<link rel="alternate" hreflang="ko" href="https://vahidgr.github.io/planlisto/ko/privacy">
+<link rel="alternate" hreflang="nl" href="https://vahidgr.github.io/planlisto/nl-NL/privacy">
+<link rel="alternate" hreflang="no" href="https://vahidgr.github.io/planlisto/no/privacy">
+<link rel="alternate" hreflang="pt-BR" href="https://vahidgr.github.io/planlisto/pt-BR/privacy">
+<link rel="alternate" hreflang="pt-PT" href="https://vahidgr.github.io/planlisto/pt-PT/privacy">
+<link rel="alternate" hreflang="sv" href="https://vahidgr.github.io/planlisto/sv/privacy">
+<link rel="alternate" hreflang="zh-Hans" href="https://vahidgr.github.io/planlisto/zh-Hans/privacy">
+<link rel="alternate" hreflang="x-default" href="https://vahidgr.github.io/planlisto/privacy">
 <link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var locales = ["en-US", "en-GB", "ar-SA", "de-DE", "es-ES", "fr-FR", "it", "ko", "nl-NL", "no", "pt-BR", "pt-PT", "sv", "zh-Hans"], page = "privacy";
+  function find(tag) {
+    var exact = locales.filter(function (l) { return l.toLowerCase() === tag; })[0];
+    if (exact) return exact;
+    var language = tag.split("-")[0];
+    if (language === "en") return "en-US";
+    if (language === "pt") return tag === "pt" ? "pt-BR" : "pt-PT";
+    if (language === "nb" || language === "nn") return "no";
+    return locales.filter(function (l) { return l.split("-")[0] === language; })[0];
+  }
+  var wanted = navigator.languages || [navigator.language || "en"];
+  for (var i = 0; i < wanted.length; i++) {
+    var locale = find(wanted[i].toLowerCase());
+    if (locale) { location.replace("/planlisto/" + locale + "/" + page + location.hash); return; }
+  }
+})();
+</script>
 </head>
 <body>
 <nav><a href="./">Planlisto</a><a href="support">Support</a><a href="privacy">Privacy</a></nav>
@@ -42,5 +77,21 @@
 <p>Planlisto is made for work and clubs, and is not directed at children.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version and its date appear on this page.</p>
+<footer aria-label="Languages">
+<a href="en-US/privacy" lang="en">English (US)</a>
+<a href="en-GB/privacy" lang="en-GB">English (UK)</a>
+<a href="ar-SA/privacy" lang="ar" dir="rtl">العربية</a>
+<a href="de-DE/privacy" lang="de">Deutsch</a>
+<a href="es-ES/privacy" lang="es">Español</a>
+<a href="fr-FR/privacy" lang="fr">Français</a>
+<a href="it/privacy" lang="it">Italiano</a>
+<a href="ko/privacy" lang="ko">한국어</a>
+<a href="nl-NL/privacy" lang="nl">Nederlands</a>
+<a href="no/privacy" lang="no">Norsk</a>
+<a href="pt-BR/privacy" lang="pt-BR">Português (Brasil)</a>
+<a href="pt-PT/privacy" lang="pt-PT">Português (Portugal)</a>
+<a href="sv/privacy" lang="sv">Svenska</a>
+<a href="zh-Hans/privacy" lang="zh-Hans">简体中文</a>
+</footer>
 </body>
 </html>
