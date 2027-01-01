@@ -21,7 +21,10 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://vahidgr.github.io/planlisto/zh-Hans/privacy">
 <link rel="alternate" hreflang="x-default" href="https://vahidgr.github.io/planlisto/privacy">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="style.css">
+<script src="scroll.js"></script>
 <script>
 (function () {
   var locales = ["en-US", "en-GB", "ar-SA", "de-DE", "es-ES", "fr-FR", "it", "ko", "nl-NL", "no", "pt-BR", "pt-PT", "sv", "zh-Hans"], page = "privacy";
@@ -43,24 +46,47 @@
 </script>
 </head>
 <body>
-<nav><a href="./">Planlisto</a><a href="support">Support</a><a href="privacy">Privacy</a></nav>
+<nav><a class="home" href="./"><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path d="M472 594 556 678 708 494" fill="none" stroke="#1d5fc4" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Planlisto</a><a href="support">Support</a><a href="privacy" aria-current="page">Privacy</a></nav>
+<main>
+<header class="top" data-scene="leave">
+<svg class="symbol" viewBox="170 150 690 720" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path class="mark shackle" d="M516 590v-62a72 72 0 0 1 144 0v62"/><rect class="solid" x="466" y="574" width="244" height="188" rx="50"/></g></svg>
 <h1>Privacy policy</h1>
 <p class="soft">Planlisto for iPhone, iPad and Mac. Last changed on 31 December 2026.</p>
-<p>Planlisto has no server of its own, no ads, no tracking and no analytics. What you write is stored in iCloud. Your data is not sold, and it is not used for anything except making the app work.</p>
+</header>
+<div class="statement" data-scene="pass"><p>Planlisto has no server of its own, no ads, no tracking and no analytics. What you write is stored in iCloud. Your data is not sold, and it is not used for anything except making the app work.</p></div>
+<div class="policy">
+<section data-reveal>
 <h2>Your projects</h2>
+<div class="text">
 <p>A project, with its tasks, descriptions, photos, links, places and deadlines, is stored in the iCloud account of the person who created it, and on the devices of its members. Only the people in the project can open it. The developer cannot.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Your name, photo and address</h2>
+<div class="text">
 <ul>
 <li>When you sign in with Apple, the app receives your name and email address. They are kept in your private iCloud data. The developer cannot see them there.</li>
 <li>People in your projects see the name and optional photo you confirm. Both are encrypted for the members of each project.</li>
 <li>So that colleagues can invite you, a scrambled form of your email address (a SHA-256 hash) is stored with your iCloud user identifier in the app’s shared iCloud database. The hash does not show the address, but someone who already knows your address can find out that you use Planlisto. You can hide your address or skip this step. People can then only invite you with a link.</li>
 </ul>
+</div>
+</section>
+<section data-reveal>
 <h2>Notifications and invitations</h2>
+<div class="text">
 <p>To tell members about a change or an invitation, the app stores a short note in the same shared database. The content of notes about tasks is encrypted. An invitation holds a link that only the invited account can open. The database also shows which iCloud user identifier sent and receives a note, and when. The sender’s app deletes its notes about tasks after 30 days.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Subscriptions</h2>
+<div class="text">
 <p>If you subscribe to Planlisto Team, Apple handles the payment. The developer never sees your payment details, and the app sends the developer nothing about your purchase. Apple gives the developer sales reports that do not name you.</p>
 <p>So that the app of every member knows how many people a project may have, your app stores that number and the date until which the plan is paid in each project you own. Only the people in the project can read it.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Contacts, calendar, photos and places</h2>
+<div class="text">
 <p>All of these are optional. The system asks you before the app can use your contacts or your calendar.</p>
 <ul>
 <li>Contacts: addresses are scrambled on your device and compared with the shared database, to show who already uses Planlisto. They are not stored.</li>
@@ -68,16 +94,40 @@
 <li>Photos: the app receives only the photos you pick. Location and camera details are removed.</li>
 <li>Places: what you type when you search for a place is sent to Apple Maps. The app never asks where you are.</li>
 </ul>
+</div>
+</section>
+<section data-reveal>
 <h2>Apple</h2>
+<div class="text">
 <p>iCloud, Sign in with Apple, notifications and Maps are Apple services, covered by <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. If you share diagnostics with app developers in your device’s settings, Apple may pass on crash reports without your name.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>How long data is kept, and how to delete it</h2>
+<div class="text">
 <p>Data stays until you delete it. In the project list, choose Actions, then Delete Account. This removes your profile, your name and photo in every project, your directory entry, the notes sent from that device, and every project you own. You leave all other projects; tasks you wrote there stay with that project’s owner. Events in your own calendar stay too. Deleting your account does not cancel a subscription; you do that in your App Store account settings. Notes sent from your other devices are removed after 30 days by the app on them.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Your rights</h2>
+<div class="text">
 <p>You can see and correct your data in the app, and delete it there. For any other question or request about your data, write to <a href="mailto:vahidgr@yahoo.com">vahidgr@yahoo.com</a>. If you live in the European Economic Area or the United Kingdom, you can also complain to your data protection authority. The legal basis for the processing described here is providing the app you asked for.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Children</h2>
+<div class="text">
 <p>Planlisto is made for work and clubs, and is not directed at children.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Changes</h2>
+<div class="text">
 <p>If this policy changes, the new version and its date appear on this page.</p>
+</div>
+</section>
+</div>
+</main>
 <footer aria-label="Languages">
 <a href="en-US/privacy" lang="en">English (US)</a>
 <a href="en-GB/privacy" lang="en-GB">English (UK)</a>

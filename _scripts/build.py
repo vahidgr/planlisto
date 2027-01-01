@@ -10,6 +10,7 @@ import re
 import sys
 from pathlib import Path
 
+import document
 import landing
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -110,7 +111,6 @@ def address(locale, page):
 
 def render(locale, page, content, forward=False):
     labels, pages = content[locale]
-    is_landing = page == "index"
     path = "" if page == "index" else page
     up = "" if forward else "../"
     alternates = "\n".join(
@@ -122,13 +122,14 @@ def render(locale, page, content, forward=False):
         + f'>{content[other][0]["name"]}</a>' for other, code in LOCALES.items())
     direction = ' dir="rtl"' if locale in RIGHT_TO_LEFT else ""
     script = FORWARD % (json.dumps(list(LOCALES)), path) if forward else ""
-    if is_landing:
-        texts = {kind[1:]: text for kind, _, text in pages[page]["blocks"]}
-        script += landing.head(texts, address(locale, page), up, SITE)
-        main = landing.body(texts, labels, inline, up, f"{locale}/" if forward else "", APP_STORE_URL)
+    blocks = pages[page]["blocks"]
+    if page == "index":
+        texts = {kind[1:]: text for kind, _, text in blocks}
+        script += landing.head(texts, address(locale, page), SITE)
+        main = landing.body(texts, inline, f"{locale}/" if forward else "", APP_STORE_URL)
     else:
-        main = f"""<nav><a href="./">Planlisto</a><a href="support">{labels["support"]}</a><a href="privacy">{labels["privacy"]}</a></nav>
-{body(pages[page]["blocks"])}"""
+        main = getattr(document, page)(blocks, inline, body)
+    current = {page: ' aria-current="page"'}
     return f"""<!doctype html>
 <html lang="{LOCALES[locale]}"{direction}>
 <head>
@@ -139,9 +140,13 @@ def render(locale, page, content, forward=False):
 {alternates}
 <link rel="alternate" hreflang="x-default" href="{address(None, page)}">
 <link rel="icon" href="{up}icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{up}{"landing" if is_landing else "style"}.css">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="{up}base.css">
+<link rel="stylesheet" href="{up}{"landing" if page == "index" else "style"}.css">
+<script src="{up}scroll.js"></script>
 {script}</head>
 <body>
+<nav><a class="home" href="./">{landing.ICON}Planlisto</a><a href="support"{current.get("support", "")}>{labels["support"]}</a><a href="privacy"{current.get("privacy", "")}>{labels["privacy"]}</a></nav>
 {main}
 <footer aria-label="{labels["languages"]}">
 {languages}

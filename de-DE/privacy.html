@@ -21,27 +21,53 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://vahidgr.github.io/planlisto/zh-Hans/privacy">
 <link rel="alternate" hreflang="x-default" href="https://vahidgr.github.io/planlisto/privacy">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="../base.css">
 <link rel="stylesheet" href="../style.css">
+<script src="../scroll.js"></script>
 </head>
 <body>
-<nav><a href="./">Planlisto</a><a href="support">Hilfe</a><a href="privacy">Datenschutz</a></nav>
+<nav><a class="home" href="./"><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path d="M472 594 556 678 708 494" fill="none" stroke="#1d5fc4" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Planlisto</a><a href="support">Hilfe</a><a href="privacy" aria-current="page">Datenschutz</a></nav>
+<main>
+<header class="top" data-scene="leave">
+<svg class="symbol" viewBox="170 150 690 720" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path class="mark shackle" d="M516 590v-62a72 72 0 0 1 144 0v62"/><rect class="solid" x="466" y="574" width="244" height="188" rx="50"/></g></svg>
 <h1>Datenschutzerklärung</h1>
 <p class="soft">Planlisto für iPhone, iPad und Mac. Zuletzt geändert am 31. Dezember 2026.</p>
-<p>Planlisto hat keinen eigenen Server, keine Werbung, kein Tracking und keine Analyse. Was du schreibst, wird in iCloud gespeichert. Deine Daten werden nicht verkauft und nur dafür verwendet, dass die App funktioniert.</p>
+</header>
+<div class="statement" data-scene="pass"><p>Planlisto hat keinen eigenen Server, keine Werbung, kein Tracking und keine Analyse. Was du schreibst, wird in iCloud gespeichert. Deine Daten werden nicht verkauft und nur dafür verwendet, dass die App funktioniert.</p></div>
+<div class="policy">
+<section data-reveal>
 <h2>Deine Projekte</h2>
+<div class="text">
 <p>Ein Projekt mit seinen Aufgaben, Beschreibungen, Fotos, Links, Orten und Fristen wird im iCloud-Account der Person gespeichert, die es angelegt hat, und auf den Geräten seiner Mitglieder. Nur die Personen im Projekt können es öffnen. Der Entwickler kann es nicht.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Dein Name, dein Foto und deine Adresse</h2>
+<div class="text">
 <ul>
 <li>Wenn du dich mit Apple anmeldest, erhält die App deinen Namen und deine E-Mail-Adresse. Sie liegen in deinen privaten iCloud-Daten. Der Entwickler kann sie dort nicht sehen.</li>
 <li>Die Personen in deinen Projekten sehen den Namen und das freiwillige Foto, die du bestätigst. Beides ist für die Mitglieder jedes Projekts verschlüsselt.</li>
 <li>Damit andere dich einladen können, wird eine unkenntlich gemachte Form deiner E-Mail-Adresse (ein SHA-256-Hash) zusammen mit deiner iCloud-Benutzerkennung in der gemeinsamen iCloud-Datenbank der App gespeichert. Der Hash zeigt die Adresse nicht. Wer sie aber schon kennt, kann herausfinden, dass du Planlisto verwendest. Du kannst deine Adresse verbergen oder diesen Schritt überspringen. Dann kann man dich nur mit einem Link einladen.</li>
 </ul>
+</div>
+</section>
+<section data-reveal>
 <h2>Mitteilungen und Einladungen</h2>
+<div class="text">
 <p>Um Mitglieder über eine Änderung oder eine Einladung zu informieren, speichert die App eine kurze Notiz in derselben gemeinsamen Datenbank. Der Inhalt von Notizen zu Aufgaben ist verschlüsselt. Eine Einladung enthält einen Link, den nur der eingeladene Account öffnen kann. Die Datenbank zeigt auch, welche iCloud-Benutzerkennung eine Notiz gesendet und empfangen hat, und wann. Die App des Absenders löscht ihre Notizen zu Aufgaben nach 30 Tagen.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Abos</h2>
+<div class="text">
 <p>Wenn du Planlisto Team abonnierst, wickelt Apple die Zahlung ab. Der Entwickler sieht deine Zahlungsdaten nie, und die App sendet ihm nichts über deinen Kauf. Apple stellt dem Entwickler Verkaufsberichte bereit, in denen du nicht namentlich vorkommst.</p>
 <p>Damit die App jedes Mitglieds weiß, wie viele Personen ein Projekt haben darf, speichert deine App diese Zahl und das Datum, bis zu dem das Abo bezahlt ist, in jedem Projekt, das dir gehört. Nur die Personen im Projekt können das lesen.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Kontakte, Kalender, Fotos und Orte</h2>
+<div class="text">
 <p>All das ist freiwillig. Das System fragt dich, bevor die App deine Kontakte oder deinen Kalender verwenden kann.</p>
 <ul>
 <li>Kontakte: Adressen werden auf deinem Gerät unkenntlich gemacht und mit der gemeinsamen Datenbank verglichen, um zu zeigen, wer Planlisto schon verwendet. Sie werden nicht gespeichert.</li>
@@ -49,16 +75,40 @@
 <li>Fotos: Die App erhält nur die Fotos, die du auswählst. Standort- und Kameradaten werden entfernt.</li>
 <li>Orte: Was du bei der Suche nach einem Ort eingibst, wird an Apple Karten gesendet. Die App fragt nie, wo du bist.</li>
 </ul>
+</div>
+</section>
+<section data-reveal>
 <h2>Apple</h2>
+<div class="text">
 <p>iCloud, „Mit Apple anmelden“, Mitteilungen und Karten sind Dienste von Apple, für die <a href="https://www.apple.com/legal/privacy/">Apples Datenschutzrichtlinie</a> gilt. Wenn du in den Einstellungen deines Geräts Diagnosedaten mit App-Entwicklern teilst, kann Apple Absturzberichte ohne deinen Namen weitergeben.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Wie lange Daten gespeichert werden und wie du sie löschst</h2>
+<div class="text">
 <p>Daten bleiben gespeichert, bis du sie löschst. Wähle in der Projektliste „Aktionen“ und dann „Account löschen“. Das entfernt dein Profil, deinen Namen und dein Foto in jedem Projekt, deinen Eintrag im Verzeichnis, die von diesem Gerät gesendeten Notizen und alle Projekte, die dir gehören. Du verlässt alle anderen Projekte; Aufgaben, die du dort geschrieben hast, bleiben beim Eigentümer des Projekts. Auch Ereignisse in deinem eigenen Kalender bleiben. Das Löschen deines Accounts kündigt kein Abo; das machst du in den Accounteinstellungen des App Store. Notizen, die du von anderen Geräten gesendet hast, entfernt die App auf diesen Geräten nach 30 Tagen.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Deine Rechte</h2>
+<div class="text">
 <p>Du kannst deine Daten in der App ansehen, berichtigen und löschen. Bei allen anderen Fragen oder Anliegen zu deinen Daten schreib an <a href="mailto:vahidgr@yahoo.com">vahidgr@yahoo.com</a>. Wenn du im Europäischen Wirtschaftsraum oder im Vereinigten Königreich lebst, kannst du dich auch bei deiner Datenschutzbehörde beschweren. Rechtsgrundlage der hier beschriebenen Verarbeitung ist die Bereitstellung der App, die du angefordert hast.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Kinder</h2>
+<div class="text">
 <p>Planlisto ist für die Arbeit und für Vereine gedacht und richtet sich nicht an Kinder.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Änderungen</h2>
+<div class="text">
 <p>Wenn sich diese Erklärung ändert, stehen die neue Fassung und ihr Datum auf dieser Seite.</p>
+</div>
+</section>
+</div>
+</main>
 <footer aria-label="Sprachen">
 <a href="../en-US/privacy" lang="en">English (US)</a>
 <a href="../en-GB/privacy" lang="en-GB">English (UK)</a>

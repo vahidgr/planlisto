@@ -1,13 +1,71 @@
-:root { color-scheme: light dark; --text: #1a2433; --soft: #5a6678; --back: #fff; --line: #dfe5ec; --link: #1f5fc4; }
-@media (prefers-color-scheme: dark) { :root { --text: #e9eef5; --soft: #a3afbf; --back: #11161d; --line: #2b3542; --link: #7fb2ff; } }
-* { box-sizing: border-box; }
-body { margin: 0 auto; max-width: 42rem; padding: 3rem 1.25rem 4rem; font: 1.0625rem/1.6 -apple-system, system-ui, sans-serif; color: var(--text); background: var(--back); }
-nav { display: flex; gap: 1.25rem; padding-bottom: 1rem; margin-bottom: 2rem; border-bottom: 1px solid var(--line); }
-nav a:first-child { font-weight: 600; margin-inline-end: auto; }
-a { color: var(--link); }
-h1 { font-size: 2rem; line-height: 1.2; letter-spacing: -.01em; margin: 0 0 .5rem; }
-h2 { font-size: 1.25rem; margin: 2.25rem 0 .5rem; }
-.soft { color: var(--soft); }
-li { margin: .35rem 0; }
-footer { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: .9375rem; }
-footer a[aria-current] { color: var(--soft); text-decoration: none; }
+/* Support and privacy. base.css comes first; rules are in _docs/ui-spec.md. */
+html { scroll-padding-top: calc(var(--bar) + 1.5rem); }
+main { overflow: clip; }
+h1, h2, summary { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; }
+
+/* Opening: the icon's two cards, with a question or a lock on the front one */
+.top { --p: 0; position: relative; isolation: isolate; text-align: center; padding: clamp(3rem, 10vh, 6rem) var(--edge) clamp(3rem, 9vh, 5.5rem); }
+/* Soft gradients, not a blur: Safari draws a wide blur with visible edges. */
+.top::before { content: ""; position: absolute; z-index: -1; inset: 0; margin: 0 auto; max-width: 76rem; opacity: .5;
+  background: radial-gradient(closest-side, #295cde, transparent) 0 40% / 62% 90% no-repeat, radial-gradient(closest-side, #1aadb3, transparent) 50% 40% / 66% 90% no-repeat, radial-gradient(closest-side, #ffb02e99, transparent) 100% 40% / 52% 80% no-repeat; }
+.symbol { display: block; width: clamp(6.5rem, 17vh, 10rem); margin: 0 auto 1.5rem; overflow: visible; }
+.symbol .mark { fill: none; stroke: #1d5fc4; stroke-width: 60; stroke-linecap: round; stroke-linejoin: round; }
+.symbol .solid { fill: #1d5fc4; }
+.top h1 { width: fit-content; margin: 0 auto; font-size: clamp(2.5rem, 1.2rem + 5vw, 5rem); }
+.top p { max-width: 36rem; margin: .75rem auto 0; font-size: clamp(1.125rem, 1rem + .5vw, 1.375rem); font-weight: 500; }
+.top .soft { color: var(--soft); font-size: 1.0625rem; }
+.motion .top .back { transform: translate(calc(var(--p) * -130px), calc(var(--p) * -70px)) rotate(calc(var(--p) * -14deg)); transform-origin: 416px 430px; }
+.motion .top .front { transform: translate(calc(var(--p) * 60px), calc(var(--p) * 30px)) rotate(calc(var(--p) * 6deg)); transform-origin: 588px 584px; }
+/* The lock is open until the page moves. */
+.motion .top .shackle { transform: translateY(calc((1 - clamp(0, var(--p) * 3.5, 1)) * -62px)); }
+
+/* Support: one list, a question per row */
+.questions { max-width: 54rem; margin: 0 auto; padding: 0 var(--edge) clamp(4rem, 12vh, 8rem); }
+details { background: var(--card); }
+details:first-child { border-radius: 1.75rem 1.75rem 0 0; }
+details:last-child { border-radius: 0 0 1.75rem 1.75rem; }
+details + details { border-top: 1px solid var(--line); }
+summary { display: flex; align-items: center; gap: 1.25rem; padding: 1.375rem clamp(1.25rem, 4vw, 2rem); cursor: pointer; list-style: none; border-radius: inherit; }
+summary::-webkit-details-marker { display: none; }
+summary:focus-visible { outline: 2px solid var(--link); outline-offset: -4px; }
+summary h2 { flex: 1; min-width: 0; font-size: clamp(1.1875rem, 1.05rem + .5vw, 1.4375rem); line-height: 1.25; letter-spacing: -.01em; }
+summary svg { flex: none; width: 1.125rem; fill: none; stroke: var(--soft); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+details[open] summary svg { transform: rotate(180deg); }
+.answer { max-width: 44rem; padding: 0 clamp(1.25rem, 4vw, 2rem) 1.75rem; color: #c7c7cc; }
+.answer p + p { margin-top: .875rem; }
+.motion summary svg { transition: transform .35s; }
+.motion details[open] .answer { animation: answer .45s cubic-bezier(.2, .7, .2, 1); }
+@keyframes answer { from { opacity: 0; transform: translateY(-.75rem); } }
+
+/* Privacy: the summary, then a heading beside each text */
+.statement { --p: 0; max-width: 62rem; margin: 0 auto; padding: clamp(2rem, 8vh, 6rem) var(--edge) clamp(4rem, 14vh, 9rem); }
+.statement p { font-size: clamp(1.625rem, 1rem + 2.3vw, 2.875rem); font-weight: 600; line-height: 1.2; letter-spacing: -.015em; }
+:is([lang=ar], [lang=ko], [lang=zh-Hans]) .statement p { letter-spacing: 0; line-height: 1.4; }
+.motion .statement span { opacity: clamp(.16, (var(--p) * (var(--n) + 5) - var(--w)) / 5, 1); }
+.policy { max-width: 72rem; margin: 0 auto; padding: 0 var(--edge) clamp(4rem, 12vh, 8rem); }
+.policy section { padding: clamp(2rem, 6vh, 3.5rem) 0; border-top: 1px solid var(--line); }
+.policy h2 { font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem); line-height: 1.15; }
+.policy .text { margin-top: 1rem; color: #c7c7cc; }
+.policy :is(p, li) + p, .policy ul + p, .policy p + ul { margin-top: 1rem; }
+.policy li { position: relative; padding-inline-start: 1.5rem; }
+.policy li + li { margin-top: .875rem; }
+.policy li::before { content: ""; position: absolute; inset-inline-start: 0; top: .55em; width: .5rem; height: .5rem; border-radius: 50%; background: var(--teal); }
+
+@media (min-width: 50rem) {
+  .policy section { display: grid; grid-template-columns: 5fr 8fr; gap: 3.5rem; }
+  .policy h2 { position: sticky; top: calc(var(--bar) + 2rem); align-self: start; }
+  .policy .text { margin-top: .25rem; }
+}
+
+@media print {
+  :root { color-scheme: light; --text: #000; --soft: #444; --card: #fff; --line: #ccc; --link: #0050b0; }
+  html, body { background: #fff; }
+  nav, footer, .symbol, .top::before, summary svg { display: none; }
+  .top, .statement, .policy section { padding-block: 1.25rem; }
+  h2, summary { break-after: avoid; }
+  p, li { break-inside: avoid; }
+  h1 { background: none; color: #000; }
+  .answer, .policy .text { color: #000; }
+  .motion .statement span, .motion [data-reveal] { opacity: 1; transform: none; }
+  details::details-content { content-visibility: visible; block-size: auto; }
+}

@@ -76,7 +76,7 @@ class BuildTests(unittest.TestCase):
     def test_every_page_loads_only_its_own_files(self):
         for folder, page, path in self.pages():
             sources = Page(path).sources
-            self.assertEqual(bool(sources), page == "index")
+            self.assertEqual(any("images/" in source for source in sources), page == "index")
             for source in sources:
                 self.assertTrue((path.parent / source).is_file(), f"{path}: {source}")
                 self.assertEqual("images/" in source, source.endswith(".webp"))
@@ -94,11 +94,16 @@ class BuildTests(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which("node"), "needs node")
     def test_scenes_follow_the_scroll_position_unless_motion_is_reduced(self):
-        for still, top, expected in [(False, 0, 0), (False, -500, 0.5), (False, -5000, 1), (True, -500, None)]:
+        for kind, still, top, expected in [
+                ("pin", False, 0, 0), ("pin", False, -500, 0.5), ("pin", False, -5000, 1), ("pin", True, -500, None),
+                ("leave", False, 0, 0), ("leave", False, -720, 0.5), ("leave", False, -5000, 1),
+                ("pass", False, 680, 0), ("pass", False, -5000, 1)]:
             code = """
               var p = null, motion = false, frames = [], ready;
-              var scene = {dataset: {scene: "pin"}, getBoundingClientRect: () => ({top: %d, height: 1800}),
+              var scene = {dataset: {scene: "%s"}, getBoundingClientRect: () => ({top: %d, height: 1800}),
                            style: {setProperty: (name, value) => { p = value; }}};
+              var question = {tagName: "DETAILS", open: false};
+              globalThis.location = {hash: "#subscribe"};
               var words = {textContent: "a b c d e f g h i", style: {setProperty() {}}, appendChild() {}};
               globalThis.innerHeight = 800;
               globalThis.matchMedia = () => ({matches: %s, addEventListener() {}});
@@ -107,14 +112,26 @@ class BuildTests(unittest.TestCase):
               globalThis.IntersectionObserver = class { observe() {} };
               globalThis.document = {
                 documentElement: {lang: "en", classList: {toggle: (_, on) => { motion = on; }, contains: () => motion}},
-                addEventListener: (_, f) => { ready = f; }, querySelector: () => words,
-                querySelectorAll: s => s === "[data-scene]" ? [scene] : [],
+                addEventListener: (_, f) => { ready = f; }, getElementById: id => id === "subscribe" ? question : null,
+                querySelectorAll: s => s === "[data-scene]" ? [scene] : s === ".statement p" ? [words] : [],
                 createElement: () => ({style: {setProperty() {}}})};
               %s
-              ready(); while (frames.length) frames.shift()(); console.log(JSON.stringify(p && Number(p)));
-            """ % (top, json.dumps(still), (build.ROOT / "landing.js").read_text("utf-8"))
+              ready(); while (frames.length) frames.shift()(); console.log(JSON.stringify([p && Number(p), question.open]));
+            """ % (kind, top, json.dumps(still), (build.ROOT / "scroll.js").read_text("utf-8"))
             result = subprocess.run(["node", "-e", code], capture_output=True, text=True, check=True).stdout
-            self.assertEqual(json.loads(result), expected)
+            self.assertEqual(json.loads(result), [expected, True])
+
+    def test_support_and_privacy_keep_every_text(self):
+        for locale in build.LOCALES:
+            _, pages = build.parse(locale)
+            for page in ("support", "privacy"):
+                built = (build.ROOT / locale / f"{page}.html").read_text("utf-8")
+                place = 0
+                for _, _, text in pages[page]["blocks"]:
+                    place = built.find(build.inline(text), place) + 1
+                    self.assertTrue(place, f"{locale} {page}: {text}")
+            headings = sum(kind == "h2" for kind, _, _ in pages["support"]["blocks"])
+            self.assertEqual((build.ROOT / locale / "support.html").read_text("utf-8").count("<details"), headings)
 
     def test_a_missing_paragraph_changes_the_shape(self):
         pages = build.parse("it")[1]

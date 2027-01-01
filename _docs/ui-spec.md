@@ -23,3 +23,16 @@ One black page per language. The app's own screens, in that language, are the on
 - Arabic is mirrored, including the direction of movement.
 - Frames are drawn in CSS. Apple's own product pictures are not used.
 - No requests to other servers.
+
+# Support and privacy
+
+The same black page, bar, headline and language list as the landing page (`base.css`). People come here for an answer, so nothing is pinned.
+
+| Part | Support | Privacy |
+| --- | --- | --- |
+| Opening | The icon's two cards with a question mark, title, address | The same cards with a lock, title, date |
+| While scrolling | The cards drift apart | The lock closes; the summary lights up word by word; sections fade in |
+| Content | One rounded list. Each question opens its answer; several can be open | A heading beside each text, above it below 800 |
+
+- A link to one question (`support#subscribe`) opens it.
+- Without JavaScript, or with Reduce Motion, all text can be read. Printing gives black text on white, with every answer.

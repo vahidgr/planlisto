@@ -1,4 +1,4 @@
-"""The landing page. What moves, and when, is in _docs/ui-spec.md, landing.css and landing.js."""
+"""The landing page. What moves, and when, is in _docs/ui-spec.md, landing.css and scroll.js."""
 import html
 
 BACK_CARD = '<rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/>'
@@ -10,16 +10,14 @@ PERSON = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="
 CHECK = '<path d="m30 52 14 14 27-32" pathLength="1"/>'
 
 
-def head(texts, address, up, site):
+def head(texts, address, site):
     escape = html.escape
     return f"""<meta name="description" content="{escape(texts["statement"])}">
-<meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Planlisto: {escape(texts["headline"])}">
 <meta property="og:description" content="{escape(texts["platforms"])}">
 <meta property="og:url" content="{address}">
 <meta property="og:image" content="{site}preview.png">
-<script src="{up}landing.js"></script>
 """
 
 
@@ -35,7 +33,7 @@ def circle(state):
     return f'<svg class="circle {state}" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44"/>{inside}</svg>'
 
 
-def body(texts, labels, inline, up, folder, app_store_url):
+def body(texts, inline, folder, app_store_url):
     t = {key: inline(text) for key, text in texts.items()}
     store = (f'<a class="store" href="{app_store_url}">{t["get"]}</a>' if app_store_url
              else f'<span class="soon">{t["soon"]}</span>')
@@ -48,8 +46,7 @@ def body(texts, labels, inline, up, folder, app_store_url):
                      for state, task, color in [("done", "task1", "green"), ("doing", "task2", "purple"),
                                                 ("todo", "task3", "blue")])
     faces = "".join(f'<i class="face {color}">{PERSON}</i>' for color in ("purple", "green", "blue", "red"))
-    return f"""<nav><a class="home" href="./">{ICON}Planlisto</a><a href="support">{labels["support"]}</a><a href="privacy">{labels["privacy"]}</a></nav>
-<main>
+    return f"""<main>
 <section class="scene opening" data-scene="pin"><div class="stage">
 <header>{ICON}<p class="name">Planlisto</p><h1>{t["headline"]}</h1><p class="lead">{t["platforms"]}</p>{store}</header>
 <div class="tablet"><div class="glow"></div><div class="screen">{picture(folder, "ipad-items", 2000, 1500, first=True)}</div></div>

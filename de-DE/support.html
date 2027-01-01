@@ -21,37 +21,95 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://vahidgr.github.io/planlisto/zh-Hans/support">
 <link rel="alternate" hreflang="x-default" href="https://vahidgr.github.io/planlisto/support">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="../base.css">
 <link rel="stylesheet" href="../style.css">
+<script src="../scroll.js"></script>
 </head>
 <body>
-<nav><a href="./">Planlisto</a><a href="support">Hilfe</a><a href="privacy">Datenschutz</a></nav>
+<nav><a class="home" href="./"><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path d="M472 594 556 678 708 494" fill="none" stroke="#1d5fc4" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Planlisto</a><a href="support" aria-current="page">Hilfe</a><a href="privacy">Datenschutz</a></nav>
+<main>
+<header class="top" data-scene="leave">
+<svg class="symbol" viewBox="170 150 690 720" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path class="mark" d="M500 520a88 88 0 1 1 130 77c-30 17-42 34-42 62"/><circle class="solid" cx="588" cy="738" r="36"/></g></svg>
 <h1>Hilfe</h1>
 <p>Schreib an <a href="mailto:vahidgr@yahoo.com">vahidgr@yahoo.com</a>. Bitte gib an, welches Gerät du verwendest und was du erwartet hast.</p>
-<h2>Eine eingeladene Person sieht nichts</h2>
+</header>
+<div class="questions">
+<details>
+<summary><h2>Eine eingeladene Person sieht nichts</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Öffne das Projekt, wähle „Mitglieder“ und dann „Link teilen“, und schick der Person den Link. Sie braucht ein Apple-Gerät mit Planlisto und einen Apple Account mit iCloud. Wenn der Link die App nicht öffnet, kann sie ihn kopieren und „Mit Link beitreten“ wählen.</p>
-<h2>Ich kann eine Aufgabe nicht ändern</h2>
+</div>
+</details>
+<details>
+<summary><h2>Ich kann eine Aufgabe nicht ändern</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Wahrscheinlich bist du Betrachter. Wer das Projekt besitzt oder verwaltet, kann dich unter „Mitglieder“ zum Bearbeiter machen.</p>
-<h2>Bei meinen Änderungen steht „Wartet auf iCloud“</h2>
+</div>
+</details>
+<details>
+<summary><h2>Bei meinen Änderungen steht „Wartet auf iCloud“</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Sie sind auf deinem Gerät gesichert und werden gesendet, sobald du online bist. Prüfe, ob du bei iCloud angemeldet bist und ob der Eigentümer des Projekts noch iCloud-Speicher frei hat.</p>
-<h2>Warum kann ich keine dritte Person einladen?</h2>
+</div>
+</details>
+<details>
+<summary><h2>Warum kann ich keine dritte Person einladen?</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Kostenlos hat ein Projekt bis zu 2 Personen, den Eigentümer eingeschlossen. Auch Personen mit dem Status „Eingeladen“ oder „Abgelehnt“ zählen, weil ihr Link weiterhin funktioniert. Der Eigentümer kann Planlisto Team abonnieren und dann bis zu 15 Personen in jedem eigenen Projekt haben, oder unter „Mitglieder“ jemanden entfernen, um Platz zu schaffen.</p>
-<h2>Warum kann ich keine Aufgabe hinzufügen?</h2>
+</div>
+</details>
+<details>
+<summary><h2>Warum kann ich keine Aufgabe hinzufügen?</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Als Betrachter kannst du nur lesen. Andernfalls hat das Projekt wahrscheinlich mehr Personen, als das Abo des Eigentümers erlaubt, zum Beispiel weil Team abgelaufen ist. Solange das so ist, kann dort niemand Aufgaben hinzufügen, Personen einladen oder Rollen ändern.</p>
 <p>Alles andere funktioniert weiter: Vorhandene Aufgaben lassen sich öffnen, bearbeiten und erledigen, und Personen können das Projekt verlassen oder entfernt werden. Die Einschränkung endet, wenn der Eigentümer ein Abo abschließt oder genug Personen gegangen sind oder entfernt wurden.</p>
-<h2 id="subscribe">Wie schließe ich ein Abo ab?</h2>
+</div>
+</details>
+<details id="subscribe">
+<summary><h2>Wie schließe ich ein Abo ab?</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Wähle in der Projektliste „Aktionen“ (die drei Punkte) und dann „Planlisto Team“. Auf dem Mac findest du es auch im Menü „Ablage“. Wähle das monatliche oder das jährliche Abo. Du siehst dort den Preis und, wenn du neu bist, den Gratismonat. Ein Abo gilt für dein iPhone, dein iPad und deinen Mac und für alle Projekte, die dir gehören.</p>
-<h2>Wie kündige oder ändere ich mein Abo?</h2>
+</div>
+</details>
+<details>
+<summary><h2>Wie kündige oder ändere ich mein Abo?</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Öffne Planlisto Team wie oben beschrieben und wähle „Abo verwalten“, oder öffne <a href="https://apps.apple.com/account/subscriptions">deine Abos im App Store</a>. Kündige mindestens 24 Stunden vor der Verlängerung. Team bleibt bis zum Ende des bezahlten Zeitraums oder des Gratismonats aktiv. Ein Wechsel zwischen monatlich und jährlich beginnt mit der nächsten Verlängerung.</p>
-<h2>Was passiert mit meinen Projekten, wenn Team endet?</h2>
+</div>
+</details>
+<details>
+<summary><h2>Was passiert mit meinen Projekten, wenn Team endet?</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Nichts wird gelöscht oder ausgeblendet, und niemand wird entfernt. Projekte mit bis zu 2 Personen funktionieren wie bisher. In größeren Projekten kannst du keine Aufgaben hinzufügen, niemanden einladen und keine Rollen ändern, bis du wieder ein Abo hast oder das Projekt höchstens 2 Personen hat.</p>
-<h2>Mein Abo fehlt auf einem anderen Gerät</h2>
+</div>
+</details>
+<details>
+<summary><h2>Mein Abo fehlt auf einem anderen Gerät</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Prüfe, ob das Gerät den App Store-Account verwendet, mit dem du das Abo abgeschlossen hast. Öffne dann Planlisto Team und wähle „Käufe wiederherstellen“.</p>
-<h2>Wie bekomme ich eine Rückerstattung?</h2>
+</div>
+</details>
+<details>
+<summary><h2>Wie bekomme ich eine Rückerstattung?</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Apple ist für Zahlungen und Rückerstattungen zuständig. Beantrage sie unter <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Wenn Apple dir das Abo erstattet, endet Team sofort.</p>
-<h2>Wird mein Abo gekündigt, wenn ich die App oder meinen Account lösche?</h2>
+</div>
+</details>
+<details>
+<summary><h2>Wird mein Abo gekündigt, wenn ich die App oder meinen Account lösche?</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Nein. Apple bucht weiter ab, bis du das Abo selbst kündigst, wie oben beschrieben. Kündige es, bevor du deinen Account oder die App löschst.</p>
-<h2>Wie lösche ich meinen Account?</h2>
+</div>
+</details>
+<details>
+<summary><h2>Wie lösche ich meinen Account?</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+<div class="answer">
 <p>Wähle in der Projektliste „Aktionen“ und dann „Account löschen“. Damit werden dein Profil und alle Projekte, die dir gehören, für alle Beteiligten gelöscht, und du verlässt alle anderen Projekte. Das kann nicht rückgängig gemacht werden und kündigt kein Abo. Öffne danach die Einstellungen deines Apple Accounts, wähle „Mit Apple anmelden“ und entferne dort Planlisto.</p>
+</div>
+</details>
+</div>
+</main>
 <footer aria-label="Sprachen">
 <a href="../en-US/support" lang="en">English (US)</a>
 <a href="../en-GB/support" lang="en-GB">English (UK)</a>

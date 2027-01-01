@@ -21,27 +21,53 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://vahidgr.github.io/planlisto/zh-Hans/privacy">
 <link rel="alternate" hreflang="x-default" href="https://vahidgr.github.io/planlisto/privacy">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="../base.css">
 <link rel="stylesheet" href="../style.css">
+<script src="../scroll.js"></script>
 </head>
 <body>
-<nav><a href="./">Planlisto</a><a href="support">Suporte</a><a href="privacy">Privacidade</a></nav>
+<nav><a class="home" href="./"><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path d="M472 594 556 678 708 494" fill="none" stroke="#1d5fc4" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Planlisto</a><a href="support">Suporte</a><a href="privacy" aria-current="page">Privacidade</a></nav>
+<main>
+<header class="top" data-scene="leave">
+<svg class="symbol" viewBox="170 150 690 720" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path class="mark shackle" d="M516 590v-62a72 72 0 0 1 144 0v62"/><rect class="solid" x="466" y="574" width="244" height="188" rx="50"/></g></svg>
 <h1>Política de privacidade</h1>
 <p class="soft">Planlisto para iPhone, iPad e Mac. Última alteração em 31 de dezembro de 2026.</p>
-<p>O Planlisto não tem servidor próprio, anúncios, rastreamento nem análises. O que você escreve fica guardado no iCloud. Seus dados não são vendidos e só são usados para o app funcionar.</p>
+</header>
+<div class="statement" data-scene="pass"><p>O Planlisto não tem servidor próprio, anúncios, rastreamento nem análises. O que você escreve fica guardado no iCloud. Seus dados não são vendidos e só são usados para o app funcionar.</p></div>
+<div class="policy">
+<section data-reveal>
 <h2>Seus projetos</h2>
+<div class="text">
 <p>Um projeto, com suas tarefas, descrições, fotos, links, lugares e prazos, fica guardado na conta do iCloud da pessoa que o criou e nos aparelhos dos membros. Só as pessoas do projeto podem abri-lo. O desenvolvedor não pode.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Seu nome, sua foto e seu endereço</h2>
+<div class="text">
 <ul>
 <li>Quando você inicia sessão com a Apple, o app recebe seu nome e seu endereço de e-mail. Eles ficam nos seus dados privados do iCloud. O desenvolvedor não pode vê-los ali.</li>
 <li>As pessoas dos seus projetos veem o nome e a foto opcional que você confirmar. Ambos são criptografados para os membros de cada projeto.</li>
 <li>Para que colegas possam convidar você, uma forma embaralhada do seu endereço de e-mail (um hash SHA-256) é guardada com seu identificador de usuário do iCloud no banco de dados compartilhado do app no iCloud. O hash não mostra o endereço, mas quem já o conhece pode descobrir que você usa o Planlisto. Você pode ocultar seu endereço ou pular esta etapa. Nesse caso, só será possível convidar você com um link.</li>
 </ul>
+</div>
+</section>
+<section data-reveal>
 <h2>Notificações e convites</h2>
+<div class="text">
 <p>Para avisar os membros sobre uma mudança ou um convite, o app guarda uma nota curta no mesmo banco de dados compartilhado. O conteúdo das notas sobre tarefas é criptografado. Um convite contém um link que só a conta convidada pode abrir. O banco de dados também mostra qual identificador de usuário do iCloud enviou e recebeu uma nota, e quando. O app de quem enviou apaga suas notas sobre tarefas depois de 30 dias.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Assinaturas</h2>
+<div class="text">
 <p>Se você assina o Planlisto Team, a Apple cuida do pagamento. O desenvolvedor nunca vê seus dados de pagamento, e o app não envia a ele nada sobre sua compra. A Apple fornece ao desenvolvedor relatórios de vendas que não identificam você.</p>
 <p>Para que o app de cada membro saiba quantas pessoas um projeto pode ter, seu app guarda esse número e a data até a qual o plano está pago em cada projeto que pertence a você. Só as pessoas do projeto podem ler isso.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Contatos, calendário, fotos e lugares</h2>
+<div class="text">
 <p>Tudo isto é opcional. O sistema pergunta antes que o app possa usar seus contatos ou seu calendário.</p>
 <ul>
 <li>Contatos: os endereços são embaralhados no seu aparelho e comparados com o banco de dados compartilhado, para mostrar quem já usa o Planlisto. Eles não são guardados.</li>
@@ -49,16 +75,40 @@
 <li>Fotos: o app recebe só as fotos que você escolher. Os dados de localização e da câmera são removidos.</li>
 <li>Lugares: o que você digita ao buscar um lugar é enviado ao Apple Maps. O app nunca pergunta onde você está.</li>
 </ul>
+</div>
+</section>
+<section data-reveal>
 <h2>Apple</h2>
+<div class="text">
 <p>iCloud, Iniciar sessão com a Apple, notificações e Mapas são serviços da Apple, cobertos pela <a href="https://www.apple.com/legal/privacy/">política de privacidade da Apple</a>. Se você compartilha diagnósticos com desenvolvedores de apps nos ajustes do aparelho, a Apple pode repassar relatórios de falhas sem seu nome.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Por quanto tempo os dados são guardados e como apagá-los</h2>
+<div class="text">
 <p>Os dados ficam guardados até você apagá-los. Na lista de projetos, escolha Ações e depois Apagar Conta. Isso remove seu perfil, seu nome e sua foto em todos os projetos, sua entrada no diretório, as notas enviadas desse aparelho e todos os projetos que pertencem a você. Você sai de todos os outros projetos; as tarefas que escreveu neles ficam com o proprietário do projeto. Os eventos do seu próprio calendário também ficam. Apagar sua conta não cancela a assinatura; isso se faz nos ajustes da sua conta da App Store. As notas enviadas dos seus outros aparelhos são removidas depois de 30 dias pelo app neles.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Seus direitos</h2>
+<div class="text">
 <p>Você pode ver e corrigir seus dados no app, e apagá-los ali. Para qualquer outra pergunta ou solicitação sobre seus dados, escreva para <a href="mailto:vahidgr@yahoo.com">vahidgr@yahoo.com</a>. Se você mora no Espaço Econômico Europeu ou no Reino Unido, também pode reclamar à sua autoridade de proteção de dados. A base legal do tratamento descrito aqui é fornecer o app que você solicitou.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Crianças</h2>
+<div class="text">
 <p>O Planlisto é feito para o trabalho e para associações, e não é voltado a crianças.</p>
+</div>
+</section>
+<section data-reveal>
 <h2>Mudanças</h2>
+<div class="text">
 <p>Se esta política mudar, a nova versão e sua data aparecerão nesta página.</p>
+</div>
+</section>
+</div>
+</main>
 <footer aria-label="Idiomas">
 <a href="../en-US/privacy" lang="en">English (US)</a>
 <a href="../en-GB/privacy" lang="en-GB">English (UK)</a>

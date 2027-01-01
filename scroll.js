@@ -1,5 +1,5 @@
 // Gives every scene its scroll progress, from 0 to 1, as the CSS variable --p.
-// landing.css does the rest. Without this script the page is complete and still.
+// The style sheets do the rest. Without this script the page is complete and still.
 (function () {
   "use strict";
   var root = document.documentElement;
@@ -12,6 +12,7 @@
   function target(scene) {
     var box = scene.element.getBoundingClientRect(), height = innerHeight;
     if (scene.pins) return limit(-box.top / Math.max(1, box.height - height));
+    if (scene.leaves) return limit(-box.top / (box.height * 0.8));
     return limit((height * 0.85 - box.top) / (box.height + height * 0.3));
   }
 
@@ -47,6 +48,12 @@
     paragraph.style.setProperty("--n", parts.length);
   }
 
+  // A link to one question, such as support#subscribe, shows its answer.
+  function openAnswer() {
+    var question = location.hash && document.getElementById(location.hash.slice(1));
+    if (question && question.tagName === "DETAILS") question.open = true;
+  }
+
   function choose() {
     root.classList.toggle("motion", !still.matches);
     request();
@@ -55,9 +62,11 @@
   choose();
   document.addEventListener("DOMContentLoaded", function () {
     scenes = Array.from(document.querySelectorAll("[data-scene]"), function (element) {
-      return { element: element, pins: element.dataset.scene === "pin", now: -1 };
+      return { element: element, pins: element.dataset.scene === "pin", leaves: element.dataset.scene === "leave", now: -1 };
     });
-    splitWords(document.querySelector(".statement p"));
+    document.querySelectorAll(".statement p").forEach(splitWords);
+    openAnswer();
+    addEventListener("hashchange", openAnswer);
     var seen = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) { entry.target.classList.add("seen"); seen.unobserve(entry.target); }

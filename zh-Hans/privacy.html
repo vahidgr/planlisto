@@ -21,27 +21,53 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://vahidgr.github.io/planlisto/zh-Hans/privacy">
 <link rel="alternate" hreflang="x-default" href="https://vahidgr.github.io/planlisto/privacy">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="../base.css">
 <link rel="stylesheet" href="../style.css">
+<script src="../scroll.js"></script>
 </head>
 <body>
-<nav><a href="./">Planlisto</a><a href="support">支持</a><a href="privacy">隐私</a></nav>
+<nav><a class="home" href="./"><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path d="M472 594 556 678 708 494" fill="none" stroke="#1d5fc4" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Planlisto</a><a href="support">支持</a><a href="privacy" aria-current="page">隐私</a></nav>
+<main>
+<header class="top" data-scene="leave">
+<svg class="symbol" viewBox="170 150 690 720" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path class="mark shackle" d="M516 590v-62a72 72 0 0 1 144 0v62"/><rect class="solid" x="466" y="574" width="244" height="188" rx="50"/></g></svg>
 <h1>隐私政策</h1>
 <p class="soft">适用于 iPhone、iPad 和 Mac 的 Planlisto。最后更改日期：2026 年 12 月 31 日。</p>
-<p>Planlisto 没有自己的服务器，没有广告，没有跟踪，也没有数据分析。你编写的内容保存在 iCloud 中。你的数据不会被出售，仅用于让 App 正常工作。</p>
+</header>
+<div class="statement" data-scene="pass"><p>Planlisto 没有自己的服务器，没有广告，没有跟踪，也没有数据分析。你编写的内容保存在 iCloud 中。你的数据不会被出售，仅用于让 App 正常工作。</p></div>
+<div class="policy">
+<section data-reveal>
 <h2>你的项目</h2>
+<div class="text">
 <p>项目及其中的任务、说明、照片、链接、地点和截止日期，保存在创建者的 iCloud 账户以及各成员的设备上。只有项目中的人可以打开。开发者无法打开。</p>
+</div>
+</section>
+<section data-reveal>
 <h2>你的姓名、照片和地址</h2>
+<div class="text">
 <ul>
 <li>当你通过 Apple 登录时，App 会收到你的姓名和电子邮件地址。它们保存在你的 iCloud 私有数据中。开发者无法在那里看到它们。</li>
 <li>项目中的人可以看到你确认的姓名和可选照片。两者均经过加密，仅供各项目的成员查看。</li>
 <li>为了让同事能够邀请你，你的电子邮件地址会转换为无法直接辨认的形式（SHA-256 哈希值），与你的 iCloud 用户标识符一起保存在 App 的共享 iCloud 数据库中。哈希值不会显示地址，但已经知道你地址的人可以查出你在使用 Planlisto。你可以隐藏地址或跳过此步骤。这样，他人就只能通过链接邀请你。</li>
 </ul>
+</div>
+</section>
+<section data-reveal>
 <h2>通知和邀请</h2>
+<div class="text">
 <p>为了告知成员有更改或邀请，App 会在同一个共享数据库中保存一条简短的记录。有关任务的记录内容经过加密。邀请中包含一个只有受邀账户才能打开的链接。数据库还会显示哪个 iCloud 用户标识符发送和接收了记录，以及相应的时间。发送者的 App 会在 30 天后删除其有关任务的记录。</p>
+</div>
+</section>
+<section data-reveal>
 <h2>订阅</h2>
+<div class="text">
 <p>如果你订阅 Planlisto Team，付款由 Apple 处理。开发者绝不会看到你的付款信息，App 也不会向开发者发送任何有关你购买的信息。Apple 会向开发者提供不含你姓名的销售报告。</p>
 <p>为了让每位成员的 App 知道项目最多可有多少人，你的 App 会在你拥有的每个项目中保存该人数以及方案付费的截止日期。只有项目中的人可以读取。</p>
+</div>
+</section>
+<section data-reveal>
 <h2>通讯录、日历、照片和地点</h2>
+<div class="text">
 <p>以上均为可选。在 App 使用你的通讯录或日历之前，系统会先询问你。</p>
 <ul>
 <li>通讯录：地址会在你的设备上转换为无法直接辨认的形式，并与共享数据库进行比较，以显示谁已在使用 Planlisto。这些地址不会被保存。</li>
@@ -49,16 +75,40 @@
 <li>照片：App 只会收到你选取的照片。位置和相机信息会被移除。</li>
 <li>地点：你在搜索地点时输入的内容会发送给 Apple 地图。App 绝不会询问你的位置。</li>
 </ul>
+</div>
+</section>
+<section data-reveal>
 <h2>Apple</h2>
+<div class="text">
 <p>iCloud、通过 Apple 登录、通知和地图是 Apple 的服务，适用 <a href="https://www.apple.com/legal/privacy/">Apple 的隐私政策</a>。如果你在设备设置中与 App 开发者共享诊断数据，Apple 可能会转交不含你姓名的崩溃报告。</p>
+</div>
+</section>
+<section data-reveal>
 <h2>数据保留多久，以及如何删除</h2>
+<div class="text">
 <p>数据会一直保留，直到你将其删除。在项目列表中，选择“操作”，然后选择“删除账户”。这将移除你的个人资料、你在每个项目中的姓名和照片、你在目录中的条目、从该设备发送的记录，以及你拥有的所有项目。你会退出所有其他项目；你在其中编写的任务会留给该项目的所有者。你自己日历中的日程也会保留。删除账户不会取消订阅；你需要在 App Store 账户设置中取消。从你的其他设备发送的记录，会在 30 天后由这些设备上的 App 移除。</p>
+</div>
+</section>
+<section data-reveal>
 <h2>你的权利</h2>
+<div class="text">
 <p>你可以在 App 中查看、更正和删除你的数据。如果对你的数据有任何其他问题或请求，请发送邮件至 <a href="mailto:vahidgr@yahoo.com">vahidgr@yahoo.com</a>。如果你居住在欧洲经济区或英国，还可以向当地的数据保护机构投诉。此处所述处理的法律依据是提供你所请求的 App。</p>
+</div>
+</section>
+<section data-reveal>
 <h2>儿童</h2>
+<div class="text">
 <p>Planlisto 专为工作和社团而设计，不面向儿童。</p>
+</div>
+</section>
+<section data-reveal>
 <h2>更改</h2>
+<div class="text">
 <p>如果本政策发生更改，新版本及其日期会显示在此页面上。</p>
+</div>
+</section>
+</div>
+</main>
 <footer aria-label="语言">
 <a href="../en-US/privacy" lang="en">English (US)</a>
 <a href="../en-GB/privacy" lang="en-GB">English (UK)</a>
