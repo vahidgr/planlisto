@@ -5,14 +5,45 @@ languages: 语言
 
 === index | Planlisto: 共享待办清单
 
-# 团队共用的待办清单
-Planlisto 是一款面向小团队的共享待办清单，支持 iPhone、iPad 和 Mac。为每个任务指定负责人和截止日期，并决定谁可以查看、谁可以编辑。项目保存在 iCloud 中，无需另外注册账户。
-需要 iOS 26、iPadOS 26 或 macOS 26，以及已启用 iCloud 的 Apple 账户。
-## 方案
-- **免费版：**项目数量不限，每个项目最多 2 人（包括所有者），包含全部功能。
-- **Planlisto Team：**你拥有的每个项目最多可有 15 人。按月或按年付费，新订阅者可免费使用 1 个月。
-只有项目所有者需要付费。你邀请的人无需订阅。订阅前，App 会以你当地的货币显示价格。
-订阅会自动续订，直到你取消为止。[如何订阅、更改或取消](support#subscribe)。适用 Apple 的[标准使用条款](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)。
+@headline 团队共享的待办清单
+@platforms iPhone、iPad 和 Mac，离线也能用
+@statement Planlisto 是一款面向小团队的共享待办清单，支持 iPhone、iPad 和 Mac。为每个任务指定负责人和截止日期，并决定谁可以查看、谁可以编辑。项目保存在 iCloud 中，无需另外注册账户。
+@todo 待办
+@doing 进行中
+@done 已完成
+@status 为每个任务设置负责人、状态和截止日期。
+@work 谁在做什么，下一步是什么，一目了然
+@workText 查看逾期任务，已完成的内容单独归类。
+@detail 所有细节，集中一处
+@detailText 添加说明、照片、网页链接和地图位置。
+@people 谁能编辑，由你决定
+@peopleText 将成员设为查看者、编辑者或管理员。随时更改角色或移除成员。
+@deadline 人人可见的截止日期
+@deadlineText 将任务添加到自己的日历，计划有变时自动更新。
+@sync 所有项目，保持同步
+@syncText 离线也能继续工作，恢复联网后自动发送更改。
+@live 始终保持最新
+@change 团队的更改会自动显示。
+@notify 任务分配给你或发生变化时收到通知。
+@invite 通过电子邮件地址或链接邀请。
+@task1 预订场地
+@task2 印刷传单
+@task3 撰写新闻稿
+@notice 陈宇航将此项目分配给了你。
+@private 注重隐私
+@fact1 项目保存在创建者的 iCloud 储存空间中
+@fact2 没有广告，没有跟踪，没有数据分析
+@fact3 随时可在 App 内删除账户和数据
+@plans 方案
+@freeName 免费版
+@freeText 项目数量不限，每个项目最多 2 人（包括所有者），包含全部功能。
+@teamName Planlisto Team
+@teamText 你拥有的每个项目最多可有 15 人。按月或按年付费，新订阅者可免费使用 1 个月。
+@pays 只有项目所有者需要付费。你邀请的人无需订阅。订阅前，App 会以你当地的货币显示价格。
+@renews 订阅会自动续订，直到你取消为止。[如何订阅、更改或取消](support#subscribe)。适用 Apple 的[标准使用条款](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)。
+@requires 需要 iOS 26、iPadOS 26 或 macOS 26，以及已启用 iCloud 的 Apple 账户。
+@soon 即将登陆 App Store
+@get 在 App Store 下载
 
 === support | Planlisto 支持
 

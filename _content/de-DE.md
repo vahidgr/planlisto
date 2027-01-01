@@ -5,14 +5,45 @@ languages: Sprachen
 
 === index | Planlisto: To Do Liste
 
-# Die To-do-Liste für dein Team
-Planlisto ist eine gemeinsame To-do-Liste für kleine Teams auf iPhone, iPad und Mac. Gib jeder Aufgabe eine zuständige Person und eine Frist, und entscheide, wer lesen und wer bearbeiten darf. Projekte bleiben in iCloud, du brauchst also keinen weiteren Account.
-Erforderlich sind iOS 26, iPadOS 26 oder macOS 26 und ein Apple Account mit iCloud.
-## Angebote
-- **Kostenlos:** so viele Projekte, wie du möchtest, mit je bis zu 2 Personen, dich eingeschlossen. Alle Funktionen sind enthalten.
-- **Planlisto Team:** bis zu 15 Personen in jedem Projekt, das dir gehört. Du zahlst monatlich oder jährlich, und neue Abonnenten erhalten 1 Monat gratis.
-Nur wer das Projekt besitzt, zahlt. Eingeladene Personen brauchen nie ein Abo. Die App zeigt dir den Preis in deiner Währung, bevor du ein Abo abschließt.
-Das Abo verlängert sich automatisch, bis du es kündigst. [So schließt du ein Abo ab, änderst oder kündigst es](support#subscribe). Es gelten die [Standardnutzungsbedingungen](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) von Apple.
+@headline Die To‑do‑Liste fürs Team
+@platforms Auf iPhone, iPad und Mac, online und offline
+@statement Planlisto ist eine gemeinsame To-do-Liste für kleine Teams auf iPhone, iPad und Mac. Gib jeder Aufgabe eine zuständige Person und eine Frist, und entscheide, wer lesen und wer bearbeiten darf. Projekte bleiben in iCloud, du brauchst also keinen weiteren Account.
+@todo Zu erledigen
+@doing In Arbeit
+@done Erledigt
+@status Gib jeder Aufgabe eine Person, einen Status und eine Frist.
+@work Wer macht was, und was kommt als Nächstes
+@workText Sieh, was überfällig ist, und halte Erledigtes getrennt.
+@detail Alle Details an einem Ort
+@detailText Füge Beschreibung, Fotos, Links und einen Ort auf der Karte hinzu.
+@people Du entscheidest, wer bearbeitet
+@peopleText Mache jede Person zum Betrachter, Bearbeiter oder Administrator. Ändere eine Rolle oder entferne jemanden, wann du willst.
+@deadline Fristen, die alle sehen
+@deadlineText Übernimm eine Aufgabe in deinen Kalender; sie ändert sich mit dem Plan.
+@sync Alle Projekte synchron
+@syncText Arbeite offline weiter; deine Änderungen werden gesendet, sobald du wieder online bist.
+@live Immer aktuell
+@change Änderungen deines Teams erscheinen von selbst.
+@notify Erhalte eine Mitteilung, wenn dir eine Aufgabe zugewiesen wird oder sich ändert.
+@invite Lade per E-Mail-Adresse oder mit einem Link ein.
+@task1 Saal buchen
+@task2 Flyer drucken
+@task3 Pressetext schreiben
+@notice Jonas Weber hat dir dieses Element zugewiesen.
+@private Privat von Anfang an
+@fact1 Projekte liegen im iCloud-Speicher der Person, die sie anlegt
+@fact2 Keine Werbung, kein Tracking, keine Analyse
+@fact3 Lösche deinen Account und deine Daten jederzeit in der App
+@plans Angebote
+@freeName Kostenlos
+@freeText So viele Projekte, wie du möchtest, mit je bis zu 2 Personen, dich eingeschlossen. Alle Funktionen sind enthalten.
+@teamName Planlisto Team
+@teamText Bis zu 15 Personen in jedem Projekt, das dir gehört. Du zahlst monatlich oder jährlich, und neue Abonnenten erhalten 1 Monat gratis.
+@pays Nur wer das Projekt besitzt, zahlt. Eingeladene Personen brauchen nie ein Abo. Die App zeigt dir den Preis in deiner Währung, bevor du ein Abo abschließt.
+@renews Das Abo verlängert sich automatisch, bis du es kündigst. [So schließt du ein Abo ab, änderst oder kündigst es](support#subscribe). Es gelten die [Standardnutzungsbedingungen](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) von Apple.
+@requires Erforderlich sind iOS 26, iPadOS 26 oder macOS 26 und ein Apple Account mit iCloud.
+@soon Bald im App Store
+@get Im App Store laden
 
 === support | Planlisto-Hilfe
 

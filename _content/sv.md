@@ -5,14 +5,45 @@ languages: Språk
 
 === index | Planlisto: Att Göra Lista
 
-# Att göra-listan för ditt team
-Planlisto är en delad att göra-lista för små team på iPhone, iPad och Mac. Ge varje uppgift en person och en deadline, och bestäm vem som får läsa och vem som får ändra. Projekten finns i iCloud, så det behövs inget extra konto.
-Kräver iOS 26, iPadOS 26 eller macOS 26 och ett Apple-konto med iCloud.
-## Abonnemang
-- **Gratis:** så många projekt du vill, med upp till 2 personer i varje, ägaren inräknad. Alla funktioner ingår.
-- **Planlisto Team:** upp till 15 personer i varje projekt du äger. Du betalar per månad eller år, och nya abonnenter får 1 månad gratis.
-Bara projektets ägare betalar. De du bjuder in behöver aldrig något abonnemang. Appen visar priset i din egen valuta innan du abonnerar.
-Abonnemanget förnyas automatiskt tills du säger upp det. [Så abonnerar du, ändrar eller säger upp](support#subscribe). Apples [standardvillkor för användning](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) gäller.
+@headline Teamets att göra‑lista
+@platforms På iPhone, iPad och Mac, online och offline
+@statement Planlisto är en delad att göra-lista för små team på iPhone, iPad och Mac. Ge varje uppgift en person och en deadline, och bestäm vem som får läsa och vem som får ändra. Projekten finns i iCloud, så det behövs inget extra konto.
+@todo Att göra
+@doing Pågår
+@done Klart
+@status Ge varje uppgift en person, en status och en deadline.
+@work Se vem som gör vad och vad som kommer sen
+@workText Se vad som är försenat och håll det som är klart för sig.
+@detail Alla detaljer på ett ställe
+@detailText Lägg till beskrivning, bilder, länkar och en plats på kartan.
+@people Du bestämmer vem som ändrar
+@peopleText Gör varje person till läsare, redigerare eller administratör. Ändra en roll eller ta bort någon när du vill.
+@deadline Deadlines som alla ser
+@deadlineText Lägg en uppgift i din egen kalender; den ändras med planen.
+@sync Alla projekt synkade
+@syncText Fortsätt arbeta offline; dina ändringar skickas när du är online igen.
+@live Alltid aktuell
+@change Teamets ändringar dyker upp av sig själva.
+@notify Få en notis när du tilldelas en uppgift eller när den ändras.
+@invite Bjud in med e-postadress eller länk.
+@task1 Boka lokalen
+@task2 Tryck flygbladen
+@task3 Skriv pressmeddelandet
+@notice Oskar Nyström tilldelade dig det här objektet.
+@private Privat från grunden
+@fact1 Projekten finns i iCloud hos den som skapar dem
+@fact2 Ingen reklam, ingen spårning och ingen analys
+@fact3 Radera ditt konto och dina data i appen när du vill
+@plans Abonnemang
+@freeName Gratis
+@freeText Så många projekt du vill, med upp till 2 personer i varje, ägaren inräknad. Alla funktioner ingår.
+@teamName Planlisto Team
+@teamText Upp till 15 personer i varje projekt du äger. Du betalar per månad eller år, och nya abonnenter får 1 månad gratis.
+@pays Bara projektets ägare betalar. De du bjuder in behöver aldrig något abonnemang. Appen visar priset i din egen valuta innan du abonnerar.
+@renews Abonnemanget förnyas automatiskt tills du säger upp det. [Så abonnerar du, ändrar eller säger upp](support#subscribe). Apples [standardvillkor för användning](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) gäller.
+@requires Kräver iOS 26, iPadOS 26 eller macOS 26 och ett Apple-konto med iCloud.
+@soon Kommer snart till App Store
+@get Hämta i App Store
 
 === support | Hjälp med Planlisto
 

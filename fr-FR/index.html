@@ -20,20 +20,91 @@
 <link rel="alternate" hreflang="sv" href="https://vahidgr.github.io/planlisto/sv/">
 <link rel="alternate" hreflang="zh-Hans" href="https://vahidgr.github.io/planlisto/zh-Hans/">
 <link rel="alternate" hreflang="x-default" href="https://vahidgr.github.io/planlisto/">
-<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../landing.css">
+<meta name="description" content="Planlisto est une liste de tâches partagée pour les petites équipes, sur iPhone, iPad et Mac. Donnez à chaque tâche une personne et une échéance, et décidez qui peut consulter et qui peut modifier. Les projets restent dans iCloud : aucun autre compte n’est nécessaire.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Planlisto: La liste de tâches de l’équipe">
+<meta property="og:description" content="Sur iPhone, iPad et Mac, même hors ligne">
+<meta property="og:url" content="https://vahidgr.github.io/planlisto/fr-FR/">
+<meta property="og:image" content="https://vahidgr.github.io/planlisto/preview.png">
+<script src="../landing.js"></script>
 </head>
 <body>
-<nav><a href="./">Planlisto</a><a href="support">Assistance</a><a href="privacy">Confidentialité</a></nav>
-<h1>La liste de tâches de votre équipe</h1>
-<p>Planlisto est une liste de tâches partagée pour les petites équipes, sur iPhone, iPad et Mac. Donnez à chaque tâche une personne et une échéance, et décidez qui peut consulter et qui peut modifier. Les projets restent dans iCloud : aucun autre compte n’est nécessaire.</p>
-<p>L’app nécessite iOS 26, iPadOS 26 ou macOS 26, et un compte Apple avec iCloud.</p>
-<h2>Offres</h2>
-<ul>
-<li><strong>Gratuit :</strong> autant de projets que vous le souhaitez, avec jusqu’à 2 personnes par projet, propriétaire compris. Toutes les fonctions sont incluses.</li>
-<li><strong>Planlisto Team :</strong> jusqu’à 15 personnes dans chaque projet dont vous êtes propriétaire. Le paiement est mensuel ou annuel, et les nouveaux abonnés ont 1 mois gratuit.</li>
-</ul>
-<p>Seul le propriétaire du projet paie. Les personnes que vous invitez n’ont jamais besoin d’abonnement. L’app affiche le prix dans votre devise avant que vous vous abonniez.</p>
-<p>L’abonnement se renouvelle automatiquement jusqu’à ce que vous l’annuliez. <a href="support#subscribe">Comment s’abonner, changer d’offre ou annuler</a>. Les <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">conditions d’utilisation standard</a> d’Apple s’appliquent.</p>
+<nav><a class="home" href="./"><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path d="M472 594 556 678 708 494" fill="none" stroke="#1d5fc4" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Planlisto</a><a href="support">Assistance</a><a href="privacy">Confidentialité</a></nav>
+<main>
+<section class="scene opening" data-scene="pin"><div class="stage">
+<header><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path d="M472 594 556 678 708 494" fill="none" stroke="#1d5fc4" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/></g></svg><p class="name">Planlisto</p><h1>La liste de tâches de l’équipe</h1><p class="lead">Sur iPhone, iPad et Mac, même hors ligne</p><span class="soon">Bientôt sur l’App Store</span></header>
+<div class="tablet"><div class="glow"></div><div class="screen"><img src="images/ipad-items.webp" width="2000" height="1500" alt="" decoding="async" fetchpriority="high"></div></div>
+<div class="phone"><div class="glow"></div><div class="screen"><img src="images/iphone-projects.webp" width="820" height="1782" alt="" decoding="async" loading="lazy"></div></div>
+</div></section>
+
+<section class="statement" data-scene="pass"><p>Planlisto est une liste de tâches partagée pour les petites équipes, sur iPhone, iPad et Mac. Donnez à chaque tâche une personne et une échéance, et décidez qui peut consulter et qui peut modifier. Les projets restent dans iCloud : aucun autre compte n’est nécessaire.</p></section>
+
+<section class="scene status" data-scene="pin"><div class="stage">
+<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="line" cx="50" cy="50" r="44"/><circle class="line orange" cx="50" cy="50" r="44"/><path class="half" d="M50 12a38 38 0 0 0 0 76z"/><circle class="full" cx="50" cy="50" r="46.5"/><path d="m30 52 14 14 27-32" pathLength="1"/></svg>
+<div><h2><span class="todo">À faire</span> <span class="doing">En cours</span> <span class="done">Terminé</span></h2><p>Donnez à chaque tâche une personne, un statut et une échéance.</p></div>
+</div></section>
+
+<section class="scene phones" data-scene="pin"><div class="stage">
+<article class="step" style="--i:0">
+<div class="words"><h2>Qui fait quoi, et ce qui vient ensuite</h2><p>Repérez les retards et mettez de côté ce qui est terminé.</p></div>
+<div class="phone"><div class="screen"><img src="images/iphone-items.webp" width="820" height="1782" alt="" decoding="async" loading="lazy"></div></div>
+</article>
+<article class="step" style="--i:1">
+<div class="words"><h2>Tous les détails réunis</h2><p>Ajoutez une description, des photos, des liens et un lieu sur la carte.</p></div>
+<div class="phone"><div class="screen"><img src="images/iphone-item.webp" width="820" height="1782" alt="" decoding="async" loading="lazy"></div></div>
+</article>
+<article class="step" style="--i:2">
+<div class="words"><h2>Vous décidez qui modifie</h2><p>Choisissez pour chacun : lecteur, éditeur ou administrateur. Changez un rôle ou retirez une personne à tout moment.</p></div>
+<div class="phone"><div class="screen"><img src="images/iphone-people.webp" width="820" height="1782" alt="" decoding="async" loading="lazy"></div></div>
+</article>
+<article class="step" style="--i:3">
+<div class="words"><h2>Des échéances visibles par tous</h2><p>Placez une tâche dans votre calendrier ; elle suit les changements.</p></div>
+<div class="phone"><div class="screen"><img src="images/iphone-deadline.webp" width="820" height="1782" alt="" decoding="async" loading="lazy"></div></div>
+</article>
+</div></section>
+
+<section class="scene sync" data-scene="pin"><div class="stage">
+<div class="words"><h2>Tous vos projets, synchronisés</h2><p>Continuez hors ligne ; vos changements partent dès le retour de la connexion.</p></div>
+<div class="family">
+<div class="window"><img src="images/mac-items.webp" width="2000" height="1260" alt="" decoding="async" loading="lazy"></div>
+<div class="tablet"><div class="screen"><img src="images/ipad-items.webp" width="2000" height="1500" alt="" decoding="async" loading="lazy"></div></div>
+<div class="phone"><div class="screen"><img src="images/iphone-items.webp" width="820" height="1782" alt="" decoding="async" loading="lazy"></div></div>
+</div>
+</div></section>
+
+<section class="live">
+<h2 data-reveal>Toujours à jour</h2>
+<div class="cards">
+<article data-reveal><div class="art"><ul class="rows">
+<li><svg class="circle done" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44"/><path d="m30 52 14 14 27-32" pathLength="1"/></svg><span>Réserver la salle</span><i class="face green"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M4 21a8 7 0 0 1 16 0z"/></svg></i></li>
+<li><svg class="circle doing" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44"/><path class="half" d="M50 12a38 38 0 0 0 0 76z"/></svg><span>Imprimer les flyers</span><i class="face purple"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M4 21a8 7 0 0 1 16 0z"/></svg></i></li>
+<li><svg class="circle todo" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44"/></svg><span>Rédiger le communiqué</span><i class="face blue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M4 21a8 7 0 0 1 16 0z"/></svg></i></li>
+</ul></div><p>Les changements de l’équipe apparaissent d’eux-mêmes.</p></article>
+<article data-reveal><div class="art"><div class="notice"><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path d="M472 594 556 678 708 494" fill="none" stroke="#1d5fc4" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/></g></svg><div><strong>Réserver la salle</strong><span>Hugo Petit vous a attribué cet élément.</span></div></div></div><p>Recevez une notification quand une tâche vous est attribuée ou change.</p></article>
+<article data-reveal><div class="art"><div class="faces"><i class="face purple"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M4 21a8 7 0 0 1 16 0z"/></svg></i><i class="face green"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M4 21a8 7 0 0 1 16 0z"/></svg></i><i class="face blue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M4 21a8 7 0 0 1 16 0z"/></svg></i><i class="face red"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M4 21a8 7 0 0 1 16 0z"/></svg></i><i class="face add"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></i></div></div><p>Invitez par adresse e-mail ou avec un lien.</p></article>
+</div>
+</section>
+
+<section class="private" data-reveal>
+<svg class="lock" viewBox="0 0 64 80" aria-hidden="true"><path d="M16 36V24a16 16 0 0 1 32 0v12"/><rect x="6" y="34" width="52" height="42" rx="12"/></svg>
+<h2>Confidentiel par conception</h2>
+<ul><li>Les projets sont dans l’espace iCloud de la personne qui les crée</li><li>Aucune publicité, aucun suivi, aucune mesure d’audience</li><li>Supprimez votre compte et vos données dans l’app à tout moment</li></ul>
+</section>
+
+<section class="plans">
+<h2 data-reveal>Offres</h2>
+<div class="cards">
+<article data-reveal><h3>Gratuit</h3><p>Autant de projets que vous le souhaitez, avec jusqu’à 2 personnes par projet, propriétaire compris. Toutes les fonctions sont incluses.</p></article>
+<article data-reveal class="team"><h3>Planlisto Team</h3><p>Jusqu’à 15 personnes dans chaque projet dont vous êtes propriétaire. Le paiement est mensuel ou annuel, et les nouveaux abonnés ont 1 mois gratuit.</p></article>
+</div>
+<div class="terms"><p>Seul le propriétaire du projet paie. Les personnes que vous invitez n’ont jamais besoin d’abonnement. L’app affiche le prix dans votre devise avant que vous vous abonniez.</p><p>L’abonnement se renouvelle automatiquement jusqu’à ce que vous l’annuliez. <a href="support#subscribe">Comment s’abonner, changer d’offre ou annuler</a>. Les <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">conditions d’utilisation standard</a> d’Apple s’appliquent.</p></div>
+</section>
+
+<section class="end" data-reveal><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true"><rect class="back" x="196" y="180" width="440" height="500" rx="108" fill="#ffb02e"/><g class="front"><rect x="348" y="324" width="480" height="520" rx="116" fill="#fff"/><path d="M472 594 556 678 708 494" fill="none" stroke="#1d5fc4" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/></g></svg><h2>La liste de tâches de l’équipe</h2><span class="soon">Bientôt sur l’App Store</span><p>L’app nécessite iOS 26, iPadOS 26 ou macOS 26, et un compte Apple avec iCloud.</p></section>
+</main>
 <footer aria-label="Langues">
 <a href="../en-US/" lang="en">English (US)</a>
 <a href="../en-GB/" lang="en-GB">English (UK)</a>

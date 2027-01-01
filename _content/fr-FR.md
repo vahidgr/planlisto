@@ -5,14 +5,45 @@ languages: Langues
 
 === index | Planlisto: To Do List partagée
 
-# La liste de tâches de votre équipe
-Planlisto est une liste de tâches partagée pour les petites équipes, sur iPhone, iPad et Mac. Donnez à chaque tâche une personne et une échéance, et décidez qui peut consulter et qui peut modifier. Les projets restent dans iCloud : aucun autre compte n’est nécessaire.
-L’app nécessite iOS 26, iPadOS 26 ou macOS 26, et un compte Apple avec iCloud.
-## Offres
-- **Gratuit :** autant de projets que vous le souhaitez, avec jusqu’à 2 personnes par projet, propriétaire compris. Toutes les fonctions sont incluses.
-- **Planlisto Team :** jusqu’à 15 personnes dans chaque projet dont vous êtes propriétaire. Le paiement est mensuel ou annuel, et les nouveaux abonnés ont 1 mois gratuit.
-Seul le propriétaire du projet paie. Les personnes que vous invitez n’ont jamais besoin d’abonnement. L’app affiche le prix dans votre devise avant que vous vous abonniez.
-L’abonnement se renouvelle automatiquement jusqu’à ce que vous l’annuliez. [Comment s’abonner, changer d’offre ou annuler](support#subscribe). Les [conditions d’utilisation standard](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) d’Apple s’appliquent.
+@headline La liste de tâches de l’équipe
+@platforms Sur iPhone, iPad et Mac, même hors ligne
+@statement Planlisto est une liste de tâches partagée pour les petites équipes, sur iPhone, iPad et Mac. Donnez à chaque tâche une personne et une échéance, et décidez qui peut consulter et qui peut modifier. Les projets restent dans iCloud : aucun autre compte n’est nécessaire.
+@todo À faire
+@doing En cours
+@done Terminé
+@status Donnez à chaque tâche une personne, un statut et une échéance.
+@work Qui fait quoi, et ce qui vient ensuite
+@workText Repérez les retards et mettez de côté ce qui est terminé.
+@detail Tous les détails réunis
+@detailText Ajoutez une description, des photos, des liens et un lieu sur la carte.
+@people Vous décidez qui modifie
+@peopleText Choisissez pour chacun : lecteur, éditeur ou administrateur. Changez un rôle ou retirez une personne à tout moment.
+@deadline Des échéances visibles par tous
+@deadlineText Placez une tâche dans votre calendrier ; elle suit les changements.
+@sync Tous vos projets, synchronisés
+@syncText Continuez hors ligne ; vos changements partent dès le retour de la connexion.
+@live Toujours à jour
+@change Les changements de l’équipe apparaissent d’eux-mêmes.
+@notify Recevez une notification quand une tâche vous est attribuée ou change.
+@invite Invitez par adresse e-mail ou avec un lien.
+@task1 Réserver la salle
+@task2 Imprimer les flyers
+@task3 Rédiger le communiqué
+@notice Hugo Petit vous a attribué cet élément.
+@private Confidentiel par conception
+@fact1 Les projets sont dans l’espace iCloud de la personne qui les crée
+@fact2 Aucune publicité, aucun suivi, aucune mesure d’audience
+@fact3 Supprimez votre compte et vos données dans l’app à tout moment
+@plans Offres
+@freeName Gratuit
+@freeText Autant de projets que vous le souhaitez, avec jusqu’à 2 personnes par projet, propriétaire compris. Toutes les fonctions sont incluses.
+@teamName Planlisto Team
+@teamText Jusqu’à 15 personnes dans chaque projet dont vous êtes propriétaire. Le paiement est mensuel ou annuel, et les nouveaux abonnés ont 1 mois gratuit.
+@pays Seul le propriétaire du projet paie. Les personnes que vous invitez n’ont jamais besoin d’abonnement. L’app affiche le prix dans votre devise avant que vous vous abonniez.
+@renews L’abonnement se renouvelle automatiquement jusqu’à ce que vous l’annuliez. [Comment s’abonner, changer d’offre ou annuler](support#subscribe). Les [conditions d’utilisation standard](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) d’Apple s’appliquent.
+@requires L’app nécessite iOS 26, iPadOS 26 ou macOS 26, et un compte Apple avec iCloud.
+@soon Bientôt sur l’App Store
+@get Télécharger dans l’App Store
 
 === support | Assistance Planlisto
 

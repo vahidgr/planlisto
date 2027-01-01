@@ -5,15 +5,17 @@ import re
 import shutil
 import subprocess
 import unittest
+import unittest.mock
 
 import build
 
 
 class Page(html.parser.HTMLParser):
-    VOID = {"meta", "link"}
+    VOID = {"meta", "link", "img"}
 
     def __init__(self, path):
         super().__init__()
+        self.sources = []
         self.links, self.ids, self.open, self.attributes = [], set(), [], {}
         self.feed(path.read_text("utf-8"))
 
@@ -22,6 +24,8 @@ class Page(html.parser.HTMLParser):
         self.attributes.setdefault(tag, attrs)
         if "href" in attrs:
             self.links.append(attrs["href"])
+        if "src" in attrs:
+            self.sources.append(attrs["src"])
         if "id" in attrs:
             self.ids.add(attrs["id"])
         if tag not in self.VOID:
@@ -68,6 +72,49 @@ class BuildTests(unittest.TestCase):
         for folder, page, path in self.pages():
             expected = build.render(folder or "en-US", page, content, forward=not folder)
             self.assertEqual(path.read_text("utf-8"), expected, path)
+
+    def test_every_page_loads_only_its_own_files(self):
+        for folder, page, path in self.pages():
+            sources = Page(path).sources
+            self.assertEqual(bool(sources), page == "index")
+            for source in sources:
+                self.assertTrue((path.parent / source).is_file(), f"{path}: {source}")
+                self.assertEqual("images/" in source, source.endswith(".webp"))
+                if "images/" in source:
+                    self.assertEqual((path.parent / source).resolve().parent.parent.name, folder or "en-US")
+
+    def test_the_store_button_appears_once_the_app_has_an_address(self):
+        content = {locale: build.parse(locale) for locale in build.LOCALES}
+        address = "https://apps.apple.com/app/id6853476477"
+        for url in (None, address):
+            with unittest.mock.patch.object(build, "APP_STORE_URL", url):
+                page = build.render("it", "index", content)
+            self.assertEqual(page.count(f'href="{address}"'), 2 if url else 0)
+            self.assertEqual("Presto su App Store" in page, not url)
+
+    @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_scenes_follow_the_scroll_position_unless_motion_is_reduced(self):
+        for still, top, expected in [(False, 0, 0), (False, -500, 0.5), (False, -5000, 1), (True, -500, None)]:
+            code = """
+              var p = null, motion = false, frames = [], ready;
+              var scene = {dataset: {scene: "pin"}, getBoundingClientRect: () => ({top: %d, height: 1800}),
+                           style: {setProperty: (name, value) => { p = value; }}};
+              var words = {textContent: "a b c d e f g h i", style: {setProperty() {}}, appendChild() {}};
+              globalThis.innerHeight = 800;
+              globalThis.matchMedia = () => ({matches: %s, addEventListener() {}});
+              globalThis.requestAnimationFrame = f => frames.push(f);
+              globalThis.addEventListener = () => {};
+              globalThis.IntersectionObserver = class { observe() {} };
+              globalThis.document = {
+                documentElement: {lang: "en", classList: {toggle: (_, on) => { motion = on; }, contains: () => motion}},
+                addEventListener: (_, f) => { ready = f; }, querySelector: () => words,
+                querySelectorAll: s => s === "[data-scene]" ? [scene] : [],
+                createElement: () => ({style: {setProperty() {}}})};
+              %s
+              ready(); while (frames.length) frames.shift()(); console.log(JSON.stringify(p && Number(p)));
+            """ % (top, json.dumps(still), (build.ROOT / "landing.js").read_text("utf-8"))
+            result = subprocess.run(["node", "-e", code], capture_output=True, text=True, check=True).stdout
+            self.assertEqual(json.loads(result), expected)
 
     def test_a_missing_paragraph_changes_the_shape(self):
         pages = build.parse("it")[1]

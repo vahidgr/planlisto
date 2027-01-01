@@ -5,14 +5,45 @@ languages: Talen
 
 === index | Planlisto: Takenlijst & To Do
 
-# De takenlijst van je team
-Planlisto is een gedeelde takenlijst voor kleine teams op iPhone, iPad en Mac. Geef elke taak een persoon en een deadline, en bepaal wie mag kijken en wie mag wijzigen. Projecten blijven in iCloud, dus je hebt geen extra account nodig.
-Vereist iOS 26, iPadOS 26 of macOS 26 en een Apple Account met iCloud.
-## Abonnementen
-- **Gratis:** zoveel projecten als je wilt, met maximaal 2 personen per project, de eigenaar meegerekend. Alle functies zijn inbegrepen.
-- **Planlisto Team:** tot 15 personen in elk project waarvan je eigenaar bent. Je betaalt per maand of per jaar, en nieuwe abonnees krijgen 1 maand gratis.
-Alleen de eigenaar van een project betaalt. Mensen die je uitnodigt, hebben nooit een abonnement nodig. De app toont de prijs in je eigen valuta voordat je een abonnement neemt.
-Een abonnement wordt automatisch verlengd tot je het opzegt. [Zo neem, wijzig of beëindig je een abonnement](support#subscribe). De [standaard gebruiksvoorwaarden](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) van Apple zijn van toepassing.
+@headline De takenlijst van je team
+@platforms Op iPhone, iPad en Mac, online en offline
+@statement Planlisto is een gedeelde takenlijst voor kleine teams op iPhone, iPad en Mac. Geef elke taak een persoon en een deadline, en bepaal wie mag kijken en wie mag wijzigen. Projecten blijven in iCloud, dus je hebt geen extra account nodig.
+@todo Te doen
+@doing Bezig
+@done Klaar
+@status Geef elke taak een persoon, een status en een deadline.
+@work Zie wie wat doet en wat daarna komt
+@workText Zie wat te laat is en houd afgerond werk apart.
+@detail Alle details op één plek
+@detailText Voeg een beschrijving, foto’s, links en een plek op de kaart toe.
+@people Jij bepaalt wie mag wijzigen
+@peopleText Maak iemand lezer, bewerker of beheerder. Wijzig een rol of verwijder iemand wanneer je wilt.
+@deadline Deadlines die iedereen ziet
+@deadlineText Zet een taak in je eigen agenda; die verandert mee met het plan.
+@sync Al je projecten gelijk
+@syncText Werk offline door; je wijzigingen worden verstuurd zodra je weer online bent.
+@live Altijd actueel
+@change Wijzigingen van je team verschijnen vanzelf.
+@notify Krijg een melding als een taak aan jou wordt toegewezen of verandert.
+@invite Nodig mensen uit via hun e-mailadres of met een link.
+@task1 Zaal reserveren
+@task2 Flyers drukken
+@task3 Persbericht schrijven
+@notice Daan Bakker heeft dit item aan jou toegewezen.
+@private Privé van opzet
+@fact1 Projecten staan in de iCloud-opslag van degene die ze maakt
+@fact2 Geen reclame, geen tracking en geen statistieken
+@fact3 Verwijder je account en je gegevens in de app wanneer je wilt
+@plans Abonnementen
+@freeName Gratis
+@freeText Zoveel projecten als je wilt, met maximaal 2 personen per project, de eigenaar meegerekend. Alle functies zijn inbegrepen.
+@teamName Planlisto Team
+@teamText Tot 15 personen in elk project waarvan je eigenaar bent. Je betaalt per maand of per jaar, en nieuwe abonnees krijgen 1 maand gratis.
+@pays Alleen de eigenaar van een project betaalt. Mensen die je uitnodigt, hebben nooit een abonnement nodig. De app toont de prijs in je eigen valuta voordat je een abonnement neemt.
+@renews Een abonnement wordt automatisch verlengd tot je het opzegt. [Zo neem, wijzig of beëindig je een abonnement](support#subscribe). De [standaard gebruiksvoorwaarden](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) van Apple zijn van toepassing.
+@requires Vereist iOS 26, iPadOS 26 of macOS 26 en een Apple Account met iCloud.
+@soon Binnenkort in de App Store
+@get Download in de App Store
 
 === support | Hulp bij Planlisto
 

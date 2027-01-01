@@ -5,14 +5,45 @@ languages: Språk
 
 === index | Planlisto: Gjøremål & To Do
 
-# Gjøremålslisten for teamet ditt
-Planlisto er en delt gjøremålsliste for små team på iPhone, iPad og Mac. Gi hver oppgave en person og en frist, og bestem hvem som kan se og hvem som kan endre. Prosjektene ligger i iCloud, så du trenger ingen ekstra konto.
-Krever iOS 26, iPadOS 26 eller macOS 26 og en Apple-konto med iCloud.
-## Abonnement
-- **Gratis:** så mange prosjekter du vil, med opptil 2 personer i hvert, eieren medregnet. Alle funksjoner er med.
-- **Planlisto Team:** opptil 15 personer i hvert prosjekt du eier. Du betaler per måned eller år, og nye abonnenter får 1 måned gratis.
-Bare eieren av prosjektet betaler. De du inviterer, trenger aldri et abonnement. Appen viser prisen i din egen valuta før du abonnerer.
-Abonnementet fornyes automatisk til du sier det opp. [Slik abonnerer du, endrer eller sier opp](support#subscribe). Apples [standardvilkår for bruk](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) gjelder.
+@headline Gjøremålslisten for teamet
+@platforms På iPhone, iPad og Mac, med og uten nett
+@statement Planlisto er en delt gjøremålsliste for små team på iPhone, iPad og Mac. Gi hver oppgave en person og en frist, og bestem hvem som kan se og hvem som kan endre. Prosjektene ligger i iCloud, så du trenger ingen ekstra konto.
+@todo Å gjøre
+@doing Pågår
+@done Ferdig
+@status Gi hver oppgave en person, en status og en frist.
+@work Se hvem som gjør hva, og hva som kommer nå
+@workText Se hva som er forsinket, og hold det som er ferdig for seg.
+@detail Alle detaljer på ett sted
+@detailText Legg til beskrivelse, bilder, lenker og et sted på kartet.
+@people Du bestemmer hvem som endrer
+@peopleText Gjør hver person til leser, redaktør eller administrator. Endre en rolle eller fjern noen når du vil.
+@deadline Frister som alle ser
+@deadlineText Legg en oppgave i din egen kalender; den endres med planen.
+@sync Alle prosjekter synkronisert
+@syncText Fortsett uten nett; endringene sendes når du er tilkoblet igjen.
+@live Alltid oppdatert
+@change Endringer fra teamet dukker opp av seg selv.
+@notify Få et varsel når du får en oppgave eller den endres.
+@invite Inviter med e-postadresse eller lenke.
+@task1 Bestill lokalet
+@task2 Trykk flygebladene
+@task3 Skriv pressemeldingen
+@notice Henrik Dahl tildelte deg dette elementet.
+@private Privat fra grunnen av
+@fact1 Prosjektene ligger i iCloud hos den som oppretter dem
+@fact2 Ingen reklame, ingen sporing og ingen analyse
+@fact3 Slett kontoen og dataene dine i appen når du vil
+@plans Abonnement
+@freeName Gratis
+@freeText Så mange prosjekter du vil, med opptil 2 personer i hvert, eieren medregnet. Alle funksjoner er med.
+@teamName Planlisto Team
+@teamText Opptil 15 personer i hvert prosjekt du eier. Du betaler per måned eller år, og nye abonnenter får 1 måned gratis.
+@pays Bare eieren av prosjektet betaler. De du inviterer, trenger aldri et abonnement. Appen viser prisen i din egen valuta før du abonnerer.
+@renews Abonnementet fornyes automatisk til du sier det opp. [Slik abonnerer du, endrer eller sier opp](support#subscribe). Apples [standardvilkår for bruk](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) gjelder.
+@requires Krever iOS 26, iPadOS 26 eller macOS 26 og en Apple-konto med iCloud.
+@soon Kommer snart i App Store
+@get Last ned fra App Store
 
 === support | Hjelp med Planlisto
 

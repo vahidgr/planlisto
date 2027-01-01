@@ -5,14 +5,45 @@ languages: Idiomas
 
 === index | Planlisto: Lista de Tareas
 
-# La lista de tareas de tu equipo
-Planlisto es una lista de tareas compartida para equipos pequeños en iPhone, iPad y Mac. Asigna a cada tarea una persona y una fecha límite, y decide quién puede ver y quién puede editar. Los proyectos se guardan en iCloud, así que no hace falta otra cuenta.
-Requiere iOS 26, iPadOS 26 o macOS 26, y una cuenta de Apple con iCloud.
-## Planes
-- **Gratis:** todos los proyectos que quieras, con hasta 2 personas en cada uno, incluido el propietario. Con todas las funciones.
-- **Planlisto Team:** hasta 15 personas en cada proyecto del que eres propietario. Se paga al mes o al año, y los nuevos suscriptores tienen 1 mes gratis.
-Solo paga el propietario del proyecto. Las personas que invites nunca necesitan una suscripción. La app muestra el precio en tu moneda antes de que te suscribas.
-La suscripción se renueva automáticamente hasta que la canceles. [Cómo suscribirse, cambiar o cancelar](support#subscribe). Se aplican las [condiciones de uso estándar](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) de Apple.
+@headline La lista de tareas de tu equipo
+@platforms En iPhone, iPad y Mac, con o sin conexión
+@statement Planlisto es una lista de tareas compartida para equipos pequeños en iPhone, iPad y Mac. Asigna a cada tarea una persona y una fecha límite, y decide quién puede ver y quién puede editar. Los proyectos se guardan en iCloud, así que no hace falta otra cuenta.
+@todo Por hacer
+@doing En curso
+@done Hecho
+@status Asigna a cada tarea una persona, un estado y una fecha límite.
+@work Quién hace qué y qué viene después
+@workText Mira qué se ha retrasado y deja aparte lo que ya está hecho.
+@detail Todos los detalles juntos
+@detailText Añade una descripción, fotos, enlaces y un lugar en el mapa.
+@people Tú decides quién edita
+@peopleText Elige si cada persona es lector, editor o administrador. Cambia un permiso o quita a alguien cuando quieras.
+@deadline Fechas límite a la vista
+@deadlineText Lleva una tarea a tu propio calendario; se actualiza si cambia el plan.
+@sync Tus proyectos, sincronizados
+@syncText Sigue trabajando sin conexión; tus cambios se envían al volver a conectarte.
+@live Siempre al día
+@change Los cambios de tu equipo aparecen solos.
+@notify Recibe un aviso cuando te asignan una tarea o cuando cambia.
+@invite Invita por correo electrónico o con un enlace.
+@task1 Reservar la sala
+@task2 Imprimir los folletos
+@task3 Escribir la nota de prensa
+@notice Pablo Navarro te ha asignado este elemento.
+@private Privada por diseño
+@fact1 Los proyectos se guardan en el iCloud de quien los crea
+@fact2 Sin anuncios, sin rastreo y sin analíticas
+@fact3 Elimina tu cuenta y tus datos desde la app cuando quieras
+@plans Planes
+@freeName Gratis
+@freeText Todos los proyectos que quieras, con hasta 2 personas en cada uno, incluido el propietario. Con todas las funciones.
+@teamName Planlisto Team
+@teamText Hasta 15 personas en cada proyecto del que eres propietario. Se paga al mes o al año, y los nuevos suscriptores tienen 1 mes gratis.
+@pays Solo paga el propietario del proyecto. Las personas que invites nunca necesitan una suscripción. La app muestra el precio en tu moneda antes de que te suscribas.
+@renews La suscripción se renueva automáticamente hasta que la canceles. [Cómo suscribirse, cambiar o cancelar](support#subscribe). Se aplican las [condiciones de uso estándar](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) de Apple.
+@requires Requiere iOS 26, iPadOS 26 o macOS 26, y una cuenta de Apple con iCloud.
+@soon Muy pronto en el App Store
+@get Descargar en el App Store
 
 === support | Ayuda de Planlisto
 

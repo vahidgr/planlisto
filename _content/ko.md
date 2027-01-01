@@ -5,14 +5,45 @@ languages: 언어
 
 === index | Planlisto: 할 일 공유 투두리스트
 
-# 팀이 함께 쓰는 할 일 목록
-Planlisto는 iPhone, iPad, Mac에서 작은 팀이 함께 쓰는 할 일 목록입니다. 할 일마다 담당자와 마감일을 정하고, 누가 보고 누가 편집할지 결정하세요. 프로젝트는 iCloud에 보관되므로 별도의 계정이 필요 없습니다.
-iOS 26, iPadOS 26 또는 macOS 26과 iCloud를 사용하는 Apple 계정이 필요합니다.
-## 요금제
-- **무료:** 프로젝트를 원하는 만큼 만들 수 있으며, 프로젝트마다 소유자를 포함해 최대 2명까지 참여할 수 있습니다. 모든 기능이 포함됩니다.
-- **Planlisto Team:** 내가 소유한 프로젝트마다 최대 15명까지 참여할 수 있습니다. 월간 또는 연간으로 결제하며, 신규 구독자는 1개월 동안 무료입니다.
-결제는 프로젝트 소유자만 합니다. 초대받은 사람은 구독할 필요가 없습니다. 구독하기 전에 앱에서 현지 통화로 가격을 확인할 수 있습니다.
-구독은 취소할 때까지 자동으로 갱신됩니다. [구독, 변경 및 취소 방법](support#subscribe). Apple의 [표준 이용 약관](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)이 적용됩니다.
+@headline 우리 팀의 할 일 목록
+@platforms iPhone, iPad, Mac에서 오프라인으로도
+@statement Planlisto는 iPhone, iPad, Mac에서 작은 팀이 함께 쓰는 할 일 목록입니다. 할 일마다 담당자와 마감일을 정하고, 누가 보고 누가 편집할지 결정하세요. 프로젝트는 iCloud에 보관되므로 별도의 계정이 필요 없습니다.
+@todo 할 일
+@doing 진행 중
+@done 완료
+@status 할 일마다 담당자, 상태, 마감일 지정.
+@work 누가 무엇을 하는지, 다음은 무엇인지 한눈에
+@workText 기한이 지난 일을 확인하고 완료한 일은 따로 정리.
+@detail 모든 세부 정보를 한곳에
+@detailText 설명, 사진, 웹 링크, 지도 위치 추가.
+@people 편집 권한은 내가 결정
+@peopleText 뷰어, 편집자, 관리자 중에서 선택. 언제든지 역할을 바꾸거나 내보내기.
+@deadline 모두가 보는 마감일
+@deadlineText 내 캘린더에 추가하면 계획이 바뀔 때 함께 업데이트.
+@sync 모든 프로젝트를 동기화
+@syncText 오프라인에서도 계속 작업하고, 다시 연결되면 전송.
+@live 언제나 최신 상태
+@change 팀의 변경 사항이 자동으로 표시.
+@notify 할 일이 배정되거나 바뀌면 알림.
+@invite 이메일 주소나 링크로 초대.
+@task1 행사장 예약
+@task2 전단지 인쇄
+@task3 보도 자료 작성
+@notice 박민준님이 이 항목을 나에게 할당했습니다.
+@private 개인정보를 지키는 설계
+@fact1 프로젝트는 만든 사람의 iCloud 저장 공간에 보관
+@fact2 광고, 추적, 분석 없음
+@fact3 앱에서 언제든지 계정과 데이터 삭제
+@plans 요금제
+@freeName 무료
+@freeText 프로젝트를 원하는 만큼 만들 수 있으며, 프로젝트마다 소유자를 포함해 최대 2명까지 참여할 수 있습니다. 모든 기능이 포함됩니다.
+@teamName Planlisto Team
+@teamText 내가 소유한 프로젝트마다 최대 15명까지 참여할 수 있습니다. 월간 또는 연간으로 결제하며, 신규 구독자는 1개월 동안 무료입니다.
+@pays 결제는 프로젝트 소유자만 합니다. 초대받은 사람은 구독할 필요가 없습니다. 구독하기 전에 앱에서 현지 통화로 가격을 확인할 수 있습니다.
+@renews 구독은 취소할 때까지 자동으로 갱신됩니다. [구독, 변경 및 취소 방법](support#subscribe). Apple의 [표준 이용 약관](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)이 적용됩니다.
+@requires iOS 26, iPadOS 26 또는 macOS 26과 iCloud를 사용하는 Apple 계정이 필요합니다.
+@soon App Store에서 곧 만나보세요
+@get App Store에서 다운로드
 
 === support | Planlisto 지원
 

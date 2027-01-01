@@ -5,14 +5,45 @@ languages: Languages
 
 === index | Planlisto: Shared To Do List
 
-# Your team’s to do list
-Planlisto is a shared to do list for small teams on iPhone, iPad and Mac. Give each task a person and a deadline, and decide who can view and who can edit. Projects stay in iCloud, so there is no extra account.
-It requires iOS 26, iPadOS 26 or macOS 26, and an Apple Account with iCloud.
-## Plans
-- **Free:** as many projects as you like, with up to 2 people in each, including the owner. Every feature is included.
-- **Planlisto Team:** up to 15 people in each project you own. You pay monthly or yearly, and new subscribers get 1 month free.
-Only the owner of a project pays. People you invite never need a plan. The app shows the price in your own currency before you subscribe.
-A subscription renews automatically until you cancel. [How to subscribe, change or cancel](support#subscribe). Apple’s [standard terms of use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) apply.
+@headline Your team’s to do list
+@platforms On iPhone, iPad and Mac, online or offline
+@statement Planlisto is a shared to do list for small teams on iPhone, iPad and Mac. Give each task a person and a deadline, and decide who can view and who can edit. Projects stay in iCloud, so there is no extra account.
+@todo To Do
+@doing In Progress
+@done Done
+@status Give each task a person, a status and a deadline.
+@work See who does what, and what comes next
+@workText See what is overdue, and keep finished work out of the way.
+@detail Every detail in one place
+@detailText Add a description, photos, web links and a place on the map.
+@people You decide who can edit
+@peopleText Make each person a viewer, an editor or an administrator. Change a role or remove someone at any time.
+@deadline Deadlines everyone sees
+@deadlineText Put a task in your own calendar; it updates when the plan changes.
+@sync All your projects, in sync
+@syncText Keep working offline; your changes are sent when you are back online.
+@live Always up to date
+@change Changes from your team appear by themselves.
+@notify Get a notification when a task is assigned to you or changes.
+@invite Invite people by email address or with a link.
+@task1 Book the venue
+@task2 Print the flyers
+@task3 Write the press release
+@notice Priya Shah assigned this item to you.
+@private Private by design
+@fact1 Projects live in the iCloud storage of the person who creates them
+@fact2 No ads, no tracking and no analytics
+@fact3 Delete your account and your data in the app at any time
+@plans Plans
+@freeName Free
+@freeText As many projects as you like, with up to 2 people in each, including the owner. Every feature is included.
+@teamName Planlisto Team
+@teamText Up to 15 people in each project you own. You pay monthly or yearly, and new subscribers get 1 month free.
+@pays Only the owner of a project pays. People you invite never need a plan. The app shows the price in your own currency before you subscribe.
+@renews A subscription renews automatically until you cancel. [How to subscribe, change or cancel](support#subscribe). Apple’s [standard terms of use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) apply.
+@requires It requires iOS 26, iPadOS 26 or macOS 26, and an Apple Account with iCloud.
+@soon Coming soon to the App Store
+@get Download on the App Store
 
 === support | Planlisto support
 
